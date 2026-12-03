@@ -1,0 +1,14 @@
+name: executive
+description: Non-technical executive summary - business risk, plain language, printable
+format: html
+sections:
+  - executive_summary
+  - target_profile
+findings:
+  include_severity: [critical, high]
+  include_evidence: false
+  include_remediation: false
+  include_references: false
+style:
+  header: "Security Assessment Overview"
+  footer: "Prepared for executive review - not for public distribution"

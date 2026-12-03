@@ -1,0 +1,12 @@
+name: bugbounty
+description: Bug bounty submission helper - evidence-heavy, PoC-ready, one finding at a time
+format: md
+sections:
+  - critical_high_findings
+findings:
+  include_severity: [critical, high]
+  include_evidence: true
+  include_remediation: false
+  include_references: true
+style:
+  header: "Bug Report"

@@ -1,0 +1,33 @@
+name: bugbounty
+description: Bug-bounty hunting - enumerate, crawl, extract params, then fuzz for high-impact bugs
+modules:
+  - subdomains-passive
+  - dns-resolve
+  - http-probe
+  - passive-url-extract
+  - web-spider
+  - parameter-discovery
+  - api-detection
+  - cve-detection
+  - software-scan
+  - parameter-fuzz
+  - javascript-analysis
+  - js-link-extract
+  - secrets-source-map
+  - reflected-parameters
+  - xss-confirm
+  - dalfox
+  - sql-injection
+  - lfi-check
+  - ssrf-check
+  - open-redirect-check
+  - cors-check
+  - sst-injection
+  - bypass-403
+  - subdomain-takeover
+  - detect-graphql
+  - graphql-audit
+  - detect-swagger
+  - api-fuzz-assetnote
+  - secrets-exposed
+  - file-download

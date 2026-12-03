@@ -1,0 +1,2972 @@
+[
+ {
+  "waf": "aeSecure (aeSecure)",
+  "kind": "header",
+  "key": "aeSecure-code",
+  "pattern": ".+?"
+ },
+ {
+  "waf": "aeSecure (aeSecure)",
+  "kind": "content",
+  "key": null,
+  "pattern": "aesecure_denied\\.png"
+ },
+ {
+  "waf": "AireeCDN (Airee)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "Airee"
+ },
+ {
+  "waf": "AireeCDN (Airee)",
+  "kind": "header",
+  "key": "X-Cache",
+  "pattern": "(\\w+\\.)?airee\\.cloud"
+ },
+ {
+  "waf": "AireeCDN (Airee)",
+  "kind": "content",
+  "key": null,
+  "pattern": "airee\\.cloud"
+ },
+ {
+  "waf": "Airlock (Phion/Ergon)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^al[_-]?(sess|lb)="
+ },
+ {
+  "waf": "Airlock (Phion/Ergon)",
+  "kind": "content",
+  "key": null,
+  "pattern": "server detected a syntax error in your request"
+ },
+ {
+  "waf": "Alert Logic (Alert Logic)",
+  "kind": "content",
+  "key": null,
+  "pattern": "<(title|h\\d{1})>requested url cannot be found"
+ },
+ {
+  "waf": "Alert Logic (Alert Logic)",
+  "kind": "content",
+  "key": null,
+  "pattern": "we are sorry.{0,10}?but the page you are looking for cannot be found"
+ },
+ {
+  "waf": "Alert Logic (Alert Logic)",
+  "kind": "content",
+  "key": null,
+  "pattern": "back to previous page"
+ },
+ {
+  "waf": "Alert Logic (Alert Logic)",
+  "kind": "content",
+  "key": null,
+  "pattern": "proceed to homepage"
+ },
+ {
+  "waf": "Alert Logic (Alert Logic)",
+  "kind": "content",
+  "key": null,
+  "pattern": "reference id"
+ },
+ {
+  "waf": "AliYunDun (Alibaba Cloud Computing)",
+  "kind": "content",
+  "key": null,
+  "pattern": "error(s)?\\.aliyun(dun)?\\.(com|net)?"
+ },
+ {
+  "waf": "AliYunDun (Alibaba Cloud Computing)",
+  "kind": "content",
+  "key": null,
+  "pattern": "alicdn\\.com\\/sd\\-base\\/static\\/\\d{1,2}\\.\\d{1,2}\\.\\d{1,2}\\/image\\/405\\.png"
+ },
+ {
+  "waf": "AliYunDun (Alibaba Cloud Computing)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Sorry, your request has been blocked as it may cause potential threats to the server\\'s security."
+ },
+ {
+  "waf": "Anquanbao (Anquanbao)",
+  "kind": "header",
+  "key": "X-Powered-By-Anquanbao",
+  "pattern": ".+?"
+ },
+ {
+  "waf": "Anquanbao (Anquanbao)",
+  "kind": "content",
+  "key": null,
+  "pattern": "aqb_cc/error/"
+ },
+ {
+  "waf": "Anubis (Techaro)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "-anubis-auth="
+ },
+ {
+  "waf": "Anubis (Techaro)",
+  "kind": "content",
+  "key": null,
+  "pattern": "/\\.within\\.website/x/cmd/anubis/"
+ },
+ {
+  "waf": "Anubis (Techaro)",
+  "kind": "content",
+  "key": null,
+  "pattern": "<script id=\"anubis_version\""
+ },
+ {
+  "waf": "Anubis (Techaro)",
+  "kind": "content",
+  "key": null,
+  "pattern": "<script id=\"anubis_challenge\""
+ },
+ {
+  "waf": "Anubis (Techaro)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Protected by.*Anubis.*From.*Techaro"
+ },
+ {
+  "waf": "Anubis (Techaro)",
+  "kind": "content",
+  "key": null,
+  "pattern": "github\\.com/TecharoHQ/anubis"
+ },
+ {
+  "waf": "AnYu (AnYu Technologies)",
+  "kind": "content",
+  "key": null,
+  "pattern": "anyu.{0,10}?the green channel"
+ },
+ {
+  "waf": "AnYu (AnYu Technologies)",
+  "kind": "content",
+  "key": null,
+  "pattern": "your access has been intercepted by anyu"
+ },
+ {
+  "waf": "Azure Application Gateway (Microsoft)",
+  "kind": "content",
+  "key": null,
+  "pattern": "<center>Microsoft-Azure-Application-Gateway/v2</center>"
+ },
+ {
+  "waf": "Azure Application Gateway (Microsoft)",
+  "kind": "content",
+  "key": null,
+  "pattern": "<h1>403 Forbidden</h1>"
+ },
+ {
+  "waf": "Approach (Approach)",
+  "kind": "content",
+  "key": null,
+  "pattern": "approach.{0,10}?web application (firewall|filtering)"
+ },
+ {
+  "waf": "Approach (Approach)",
+  "kind": "content",
+  "key": null,
+  "pattern": "approach.{0,10}?infrastructure team"
+ },
+ {
+  "waf": "Armor Defense (Armor)",
+  "kind": "content",
+  "key": null,
+  "pattern": "blocked by website protection from armor"
+ },
+ {
+  "waf": "Armor Defense (Armor)",
+  "kind": "content",
+  "key": null,
+  "pattern": "please create an armor support ticket"
+ },
+ {
+  "waf": "ArvanCloud (ArvanCloud)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "ArvanCloud"
+ },
+ {
+  "waf": "ASPA Firewall (ASPA Engineering Co.)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "ASPA[\\-_]?WAF"
+ },
+ {
+  "waf": "ASPA Firewall (ASPA Engineering Co.)",
+  "kind": "header",
+  "key": "ASPA-Cache-Status",
+  "pattern": ".+?"
+ },
+ {
+  "waf": "ASP.NET Generic (Microsoft)",
+  "kind": "content",
+  "key": null,
+  "pattern": "iis (\\d+.)+?detailed error"
+ },
+ {
+  "waf": "ASP.NET Generic (Microsoft)",
+  "kind": "content",
+  "key": null,
+  "pattern": "potentially dangerous request querystring"
+ },
+ {
+  "waf": "ASP.NET Generic (Microsoft)",
+  "kind": "content",
+  "key": null,
+  "pattern": "application error from being viewed remotely (for security reasons)?"
+ },
+ {
+  "waf": "ASP.NET Generic (Microsoft)",
+  "kind": "content",
+  "key": null,
+  "pattern": "An application error occurred on the server"
+ },
+ {
+  "waf": "Astra (Czar Securities)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^cz_astra_csrf_cookie"
+ },
+ {
+  "waf": "Astra (Czar Securities)",
+  "kind": "content",
+  "key": null,
+  "pattern": "astrawebsecurity\\.freshdesk\\.com"
+ },
+ {
+  "waf": "Astra (Czar Securities)",
+  "kind": "content",
+  "key": null,
+  "pattern": "www\\.getastra\\.com/assets/images"
+ },
+ {
+  "waf": "AWS Elastic Load Balancer (Amazon)",
+  "kind": "header",
+  "key": "X-AMZ-ID",
+  "pattern": ".+?"
+ },
+ {
+  "waf": "AWS Elastic Load Balancer (Amazon)",
+  "kind": "header",
+  "key": "X-AMZ-Request-ID",
+  "pattern": ".+?"
+ },
+ {
+  "waf": "AWS Elastic Load Balancer (Amazon)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "aws.?elb"
+ },
+ {
+  "waf": "AWS Elastic Load Balancer (Amazon)",
+  "kind": "header",
+  "key": "X-Blocked-By-WAF",
+  "pattern": "Blocked_by_custom_response_for_AWSManagedRules.*"
+ },
+ {
+  "waf": "AWS Elastic Load Balancer (Amazon)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^aws.?alb="
+ },
+ {
+  "waf": "Azion Edge Firewall (Azion)",
+  "kind": "header",
+  "key": "x-azion-edge-pop",
+  "pattern": ".+?"
+ },
+ {
+  "waf": "Azion Edge Firewall (Azion)",
+  "kind": "header",
+  "key": "x-azion-request-id",
+  "pattern": ".+?"
+ },
+ {
+  "waf": "Baffin Bay (Mastercard)",
+  "kind": "header",
+  "key": "server",
+  "pattern": "baffin-bay-inlet"
+ },
+ {
+  "waf": "Yunjiasu (Baidu Cloud Computing)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "yunjiasu.*"
+ },
+ {
+  "waf": "Yunjiasu (Baidu Cloud Computing)",
+  "kind": "content",
+  "key": null,
+  "pattern": "href=\"/.well-known/yunjiasu-cgi/"
+ },
+ {
+  "waf": "Yunjiasu (Baidu Cloud Computing)",
+  "kind": "content",
+  "key": null,
+  "pattern": "document.cookie='yjs_use_ob=0"
+ },
+ {
+  "waf": "Barikode (Ethic Ninja)",
+  "kind": "content",
+  "key": null,
+  "pattern": "<strong>barikode<.strong>"
+ },
+ {
+  "waf": "Barracuda (Barracuda Networks)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^barra_counter_session="
+ },
+ {
+  "waf": "Barracuda (Barracuda Networks)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^BNI__BARRACUDA_LB_COOKIE="
+ },
+ {
+  "waf": "Barracuda (Barracuda Networks)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^BNI_persistence="
+ },
+ {
+  "waf": "Barracuda (Barracuda Networks)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^BN[IE]S_.*?="
+ },
+ {
+  "waf": "Barracuda (Barracuda Networks)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Barracuda.Networks"
+ },
+ {
+  "waf": "Bekchy (Faydata Technologies Inc.)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Bekchy.{0,10}?Access Denied"
+ },
+ {
+  "waf": "Bekchy (Faydata Technologies Inc.)",
+  "kind": "content",
+  "key": null,
+  "pattern": "bekchy\\.com/report"
+ },
+ {
+  "waf": "Beluga CDN (Beluga)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "Beluga"
+ },
+ {
+  "waf": "Beluga CDN (Beluga)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^beluga_request_trail="
+ },
+ {
+  "waf": "BinarySec (BinarySec)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "BinarySec"
+ },
+ {
+  "waf": "BinarySec (BinarySec)",
+  "kind": "header",
+  "key": "x-binarysec-via",
+  "pattern": ".+"
+ },
+ {
+  "waf": "BinarySec (BinarySec)",
+  "kind": "header",
+  "key": "x-binarysec-nocache",
+  "pattern": ".+"
+ },
+ {
+  "waf": "BitNinja (BitNinja)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Security check by BitNinja"
+ },
+ {
+  "waf": "BitNinja (BitNinja)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Visitor anti-robot validation"
+ },
+ {
+  "waf": "BlockDoS (BlockDoS)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "blockdos\\.net"
+ },
+ {
+  "waf": "Bluedon (Bluedon IST)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "BDWAF"
+ },
+ {
+  "waf": "Bluedon (Bluedon IST)",
+  "kind": "content",
+  "key": null,
+  "pattern": "bluedon web application firewall"
+ },
+ {
+  "waf": "BulletProof Security Pro (AITpro Security)",
+  "kind": "content",
+  "key": null,
+  "pattern": "\\+?bpsMessage"
+ },
+ {
+  "waf": "BulletProof Security Pro (AITpro Security)",
+  "kind": "content",
+  "key": null,
+  "pattern": "403 Forbidden Error Page"
+ },
+ {
+  "waf": "BulletProof Security Pro (AITpro Security)",
+  "kind": "content",
+  "key": null,
+  "pattern": "If you arrived here due to a search"
+ },
+ {
+  "waf": "CacheFly CDN (CacheFly)",
+  "kind": "header",
+  "key": "BestCDN",
+  "pattern": "Cachefly"
+ },
+ {
+  "waf": "CacheFly CDN (CacheFly)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^cfly_req.*="
+ },
+ {
+  "waf": "CacheWall (Varnish)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "Varnish"
+ },
+ {
+  "waf": "CacheWall (Varnish)",
+  "kind": "header",
+  "key": "X-Varnish",
+  "pattern": ".+"
+ },
+ {
+  "waf": "CacheWall (Varnish)",
+  "kind": "header",
+  "key": "X-Cachewall-Action",
+  "pattern": ".+?"
+ },
+ {
+  "waf": "CacheWall (Varnish)",
+  "kind": "header",
+  "key": "X-Cachewall-Reason",
+  "pattern": ".+?"
+ },
+ {
+  "waf": "CacheWall (Varnish)",
+  "kind": "content",
+  "key": null,
+  "pattern": "security by cachewall"
+ },
+ {
+  "waf": "CacheWall (Varnish)",
+  "kind": "content",
+  "key": null,
+  "pattern": "403 naughty.{0,10}?not nice!"
+ },
+ {
+  "waf": "CacheWall (Varnish)",
+  "kind": "content",
+  "key": null,
+  "pattern": "varnish cache server"
+ },
+ {
+  "waf": "CdnNS Application Gateway (CdnNs/WdidcNet)",
+  "kind": "content",
+  "key": null,
+  "pattern": "cdnnswaf application gateway"
+ },
+ {
+  "waf": "WP Cerber Security (Cerber Tech)",
+  "kind": "content",
+  "key": null,
+  "pattern": "your request looks suspicious or similar to automated"
+ },
+ {
+  "waf": "WP Cerber Security (Cerber Tech)",
+  "kind": "content",
+  "key": null,
+  "pattern": "our server stopped processing your request"
+ },
+ {
+  "waf": "WP Cerber Security (Cerber Tech)",
+  "kind": "content",
+  "key": null,
+  "pattern": "We.re sorry.{0,10}?you are not allowed to proceed"
+ },
+ {
+  "waf": "WP Cerber Security (Cerber Tech)",
+  "kind": "content",
+  "key": null,
+  "pattern": "requests from spam posting software"
+ },
+ {
+  "waf": "WP Cerber Security (Cerber Tech)",
+  "kind": "content",
+  "key": null,
+  "pattern": "<title>403 Access Forbidden"
+ },
+ {
+  "waf": "ChinaCache Load Balancer (ChinaCache)",
+  "kind": "header",
+  "key": "Powered-By-ChinaCache",
+  "pattern": ".+"
+ },
+ {
+  "waf": "Chuang Yu Shield (Yunaq)",
+  "kind": "content",
+  "key": null,
+  "pattern": "www\\.365cyd\\.com"
+ },
+ {
+  "waf": "Chuang Yu Shield (Yunaq)",
+  "kind": "content",
+  "key": null,
+  "pattern": "help\\.365cyd\\.com/cyd\\-error\\-help.html\\?code=403"
+ },
+ {
+  "waf": "ACE XML Gateway (Cisco)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "ACE XML Gateway"
+ },
+ {
+  "waf": "Cloudbric (Penta Security)",
+  "kind": "content",
+  "key": null,
+  "pattern": "<title>Cloudbric.{0,5}?ERROR!"
+ },
+ {
+  "waf": "Cloudbric (Penta Security)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Your request was blocked by Cloudbric"
+ },
+ {
+  "waf": "Cloudbric (Penta Security)",
+  "kind": "content",
+  "key": null,
+  "pattern": "please contact Cloudbric Support"
+ },
+ {
+  "waf": "Cloudbric (Penta Security)",
+  "kind": "content",
+  "key": null,
+  "pattern": "cloudbric\\.zendesk\\.com"
+ },
+ {
+  "waf": "Cloudbric (Penta Security)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Cloudbric Help Center"
+ },
+ {
+  "waf": "Cloudbric (Penta Security)",
+  "kind": "content",
+  "key": null,
+  "pattern": "malformed request syntax.{0,4}?invalid request message framing.{0,4}?or deceptive request routing"
+ },
+ {
+  "waf": "Cloudflare (Cloudflare Inc.)",
+  "kind": "header",
+  "key": "server",
+  "pattern": "cloudflare"
+ },
+ {
+  "waf": "Cloudflare (Cloudflare Inc.)",
+  "kind": "header",
+  "key": "server",
+  "pattern": "cloudflare[-_]nginx"
+ },
+ {
+  "waf": "Cloudflare (Cloudflare Inc.)",
+  "kind": "header",
+  "key": "cf-ray",
+  "pattern": ".+?"
+ },
+ {
+  "waf": "Cloudflare (Cloudflare Inc.)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "__cfduid"
+ },
+ {
+  "waf": "Cloudfloor (Cloudfloor DNS)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "CloudfloorDNS(.WAF)?"
+ },
+ {
+  "waf": "Cloudfloor (Cloudfloor DNS)",
+  "kind": "content",
+  "key": null,
+  "pattern": "<(title|h\\d{1})>CloudfloorDNS.{0,6}?Web Application Firewall Error"
+ },
+ {
+  "waf": "Cloudfloor (Cloudfloor DNS)",
+  "kind": "content",
+  "key": null,
+  "pattern": "www\\.cloudfloordns\\.com/contact"
+ },
+ {
+  "waf": "Cloudfront (Amazon)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "Cloudfront"
+ },
+ {
+  "waf": "Cloudfront (Amazon)",
+  "kind": "header",
+  "key": "Via",
+  "pattern": "([0-9\\.]+?)? \\w+?\\.cloudfront\\.net \\(Cloudfront\\)"
+ },
+ {
+  "waf": "Cloudfront (Amazon)",
+  "kind": "header",
+  "key": "X-Amz-Cf-Id",
+  "pattern": ".+?"
+ },
+ {
+  "waf": "Cloudfront (Amazon)",
+  "kind": "header",
+  "key": "X-Cache",
+  "pattern": "Error from Cloudfront"
+ },
+ {
+  "waf": "Cloudfront (Amazon)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Generated by cloudfront \\(CloudFront\\)"
+ },
+ {
+  "waf": "Cloud Protector (Rohde & Schwarz CyberSecurity)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Cloud Protector.*?by Rohde.{3,8}?Schwarz Cybersecurity"
+ },
+ {
+  "waf": "Cloud Protector (Rohde & Schwarz CyberSecurity)",
+  "kind": "content",
+  "key": null,
+  "pattern": "<a href='https?:\\/\\/(?:www\\.)?cloudprotector\\.com\\/'>R.{1,6}?S.Cloud Protector"
+ },
+ {
+  "waf": "Comodo cWatch (Comodo CyberSecurity)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "Protected by COMODO WAF(.+)?"
+ },
+ {
+  "waf": "CrawlProtect (Jean-Denis Brun)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^crawlprotecttag="
+ },
+ {
+  "waf": "CrawlProtect (Jean-Denis Brun)",
+  "kind": "content",
+  "key": null,
+  "pattern": "<title>crawlprotect"
+ },
+ {
+  "waf": "CrawlProtect (Jean-Denis Brun)",
+  "kind": "content",
+  "key": null,
+  "pattern": "this site is protected by crawlprotect"
+ },
+ {
+  "waf": "DDoS-GUARD (DDOS-GUARD CORP.)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "ddos-guard"
+ },
+ {
+  "waf": "DDoS-GUARD (DDOS-GUARD CORP.)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^__ddg1.*?="
+ },
+ {
+  "waf": "DDoS-GUARD (DDOS-GUARD CORP.)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^__ddg2.*?="
+ },
+ {
+  "waf": "DDoS-GUARD (DDOS-GUARD CORP.)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^__ddgid.*?="
+ },
+ {
+  "waf": "DDoS-GUARD (DDOS-GUARD CORP.)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^__ddgmark.*?="
+ },
+ {
+  "waf": "Distil (Distil Networks)",
+  "kind": "content",
+  "key": null,
+  "pattern": "cdn\\.distilnetworks\\.com/images/anomaly\\.detected\\.png"
+ },
+ {
+  "waf": "Distil (Distil Networks)",
+  "kind": "content",
+  "key": null,
+  "pattern": "distilCaptchaForm"
+ },
+ {
+  "waf": "Distil (Distil Networks)",
+  "kind": "content",
+  "key": null,
+  "pattern": "distilCallbackGuard"
+ },
+ {
+  "waf": "DOSarrest (DOSarrest Internet Security)",
+  "kind": "header",
+  "key": "X-DIS-Request-ID",
+  "pattern": ".+"
+ },
+ {
+  "waf": "DOSarrest (DOSarrest Internet Security)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "DOSarrest(.*)?"
+ },
+ {
+  "waf": "DotDefender (Applicure Technologies)",
+  "kind": "header",
+  "key": "X-dotDefender-denied",
+  "pattern": ".+?"
+ },
+ {
+  "waf": "DotDefender (Applicure Technologies)",
+  "kind": "content",
+  "key": null,
+  "pattern": "dotdefender blocked your request"
+ },
+ {
+  "waf": "DotDefender (Applicure Technologies)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Applicure is the leading provider of web application security"
+ },
+ {
+  "waf": "DynamicWeb Injection Check (DynamicWeb)",
+  "kind": "header",
+  "key": "X-403-Status-By",
+  "pattern": "dw.inj.check"
+ },
+ {
+  "waf": "DynamicWeb Injection Check (DynamicWeb)",
+  "kind": "content",
+  "key": null,
+  "pattern": "by dynamic check(.{0,10}?module)?"
+ },
+ {
+  "waf": "Edgecast (Verizon Digital Media)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "^ECD(.+)?"
+ },
+ {
+  "waf": "Edgecast (Verizon Digital Media)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "^ECS(.*)?"
+ },
+ {
+  "waf": "Eisoo Cloud Firewall (Eisoo)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "EisooWAF(\\-AZURE)?/?"
+ },
+ {
+  "waf": "Eisoo Cloud Firewall (Eisoo)",
+  "kind": "content",
+  "key": null,
+  "pattern": "<link.{0,10}?href=\\\"/eisoo\\-firewall\\-block\\.css"
+ },
+ {
+  "waf": "Eisoo Cloud Firewall (Eisoo)",
+  "kind": "content",
+  "key": null,
+  "pattern": "www\\.eisoo\\.com"
+ },
+ {
+  "waf": "Eisoo Cloud Firewall (Eisoo)",
+  "kind": "content",
+  "key": null,
+  "pattern": "&copy; \\d{4} Eisoo Inc"
+ },
+ {
+  "waf": "Envoy (EnvoyProxy)",
+  "kind": "header",
+  "key": "server",
+  "pattern": "envoy"
+ },
+ {
+  "waf": "Envoy (EnvoyProxy)",
+  "kind": "header",
+  "key": "x-envoy-upstream-service-time",
+  "pattern": ".+"
+ },
+ {
+  "waf": "Envoy (EnvoyProxy)",
+  "kind": "header",
+  "key": "x-envoy-downstream-service-cluster",
+  "pattern": ".+"
+ },
+ {
+  "waf": "Envoy (EnvoyProxy)",
+  "kind": "header",
+  "key": "x-envoy-downstream-service-node",
+  "pattern": ".+"
+ },
+ {
+  "waf": "Envoy (EnvoyProxy)",
+  "kind": "header",
+  "key": "x-envoy-external-address",
+  "pattern": ".+"
+ },
+ {
+  "waf": "Envoy (EnvoyProxy)",
+  "kind": "header",
+  "key": "x-envoy-force-trace",
+  "pattern": ".+"
+ },
+ {
+  "waf": "Envoy (EnvoyProxy)",
+  "kind": "header",
+  "key": "x-envoy-internal",
+  "pattern": ".+"
+ },
+ {
+  "waf": "Envoy (EnvoyProxy)",
+  "kind": "header",
+  "key": "x-envoy-original-dst-host",
+  "pattern": ".+"
+ },
+ {
+  "waf": "Envoy (EnvoyProxy)",
+  "kind": "header",
+  "key": "x-envoy-original-path",
+  "pattern": ".+"
+ },
+ {
+  "waf": "Envoy (EnvoyProxy)",
+  "kind": "header",
+  "key": "x-envoy-local-overloaded",
+  "pattern": ".+"
+ },
+ {
+  "waf": "Expression Engine (EllisLab)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^exp_track.+?="
+ },
+ {
+  "waf": "Expression Engine (EllisLab)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^exp_last_.+?="
+ },
+ {
+  "waf": "Expression Engine (EllisLab)",
+  "kind": "content",
+  "key": null,
+  "pattern": "invalid get data"
+ },
+ {
+  "waf": "BIG-IP AP Manager (F5 Networks)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "Big([-_])?IP"
+ },
+ {
+  "waf": "BIG-IP AP Manager (F5 Networks)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^LastMRH_Session"
+ },
+ {
+  "waf": "BIG-IP AP Manager (F5 Networks)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^MRHSession"
+ },
+ {
+  "waf": "BIG-IP AP Manager (F5 Networks)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^MRHSession"
+ },
+ {
+  "waf": "BIG-IP AP Manager (F5 Networks)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^F5_fullWT"
+ },
+ {
+  "waf": "BIG-IP AP Manager (F5 Networks)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^F5_fullWT"
+ },
+ {
+  "waf": "BIG-IP AP Manager (F5 Networks)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^F5_HT_shrinked"
+ },
+ {
+  "waf": "BIG-IP AppSec Manager (F5 Networks)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "TS[a-fA-F0-9]{8}=.+"
+ },
+ {
+  "waf": "BIG-IP AppSec Manager (F5 Networks)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "TS[a-fA-F0-9]{6}=.+"
+ },
+ {
+  "waf": "BIG-IP AppSec Manager (F5 Networks)",
+  "kind": "content",
+  "key": null,
+  "pattern": "the requested url was rejected"
+ },
+ {
+  "waf": "BIG-IP AppSec Manager (F5 Networks)",
+  "kind": "content",
+  "key": null,
+  "pattern": "please consult with your administrator"
+ },
+ {
+  "waf": "BIG-IP Local Traffic Manager (F5 Networks)",
+  "kind": "header",
+  "key": "X-Cnection",
+  "pattern": "close"
+ },
+ {
+  "waf": "BIG-IP Local Traffic Manager (F5 Networks)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^bigipserver"
+ },
+ {
+  "waf": "FirePass (F5 Networks)",
+  "kind": "header",
+  "key": "Location",
+  "pattern": "\\/my\\.logon\\.php3"
+ },
+ {
+  "waf": "FirePass (F5 Networks)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^VHOST"
+ },
+ {
+  "waf": "FirePass (F5 Networks)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^F5_fire.+?"
+ },
+ {
+  "waf": "FirePass (F5 Networks)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^F5_passid_shrinked"
+ },
+ {
+  "waf": "Trafficshield (F5 Networks)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "F5-TrafficShield"
+ },
+ {
+  "waf": "Trafficshield (F5 Networks)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^ASINFO="
+ },
+ {
+  "waf": "Fastly (Fastly CDN)",
+  "kind": "header",
+  "key": "X-Fastly-Request-ID",
+  "pattern": "\\w+"
+ },
+ {
+  "waf": "Fastly (Fastly CDN)",
+  "kind": "header",
+  "key": "X-Served-By",
+  "pattern": "^cache-[a-z]{3}\\d+-[A-Z]{3}"
+ },
+ {
+  "waf": "FortiGate (Fortinet)",
+  "kind": "content",
+  "key": null,
+  "pattern": "//globalurl.fortinet.net"
+ },
+ {
+  "waf": "FortiGate (Fortinet)",
+  "kind": "content",
+  "key": null,
+  "pattern": "FortiGate Application Control"
+ },
+ {
+  "waf": "FortiGate (Fortinet)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Web Application Firewall"
+ },
+ {
+  "waf": "FortiGate (Fortinet)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Event ID"
+ },
+ {
+  "waf": "FortiGate (Fortinet)",
+  "kind": "content",
+  "key": null,
+  "pattern": "//globalurl.fortinet.net"
+ },
+ {
+  "waf": "FortiGuard (Fortinet)",
+  "kind": "content",
+  "key": null,
+  "pattern": "FortiGuard Intrusion Prevention"
+ },
+ {
+  "waf": "FortiGuard (Fortinet)",
+  "kind": "content",
+  "key": null,
+  "pattern": "//globalurl.fortinet.net"
+ },
+ {
+  "waf": "FortiWeb (Fortinet)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^FORTIWAFSID="
+ },
+ {
+  "waf": "FortiWeb (Fortinet)",
+  "kind": "content",
+  "key": null,
+  "pattern": ".fgd_icon"
+ },
+ {
+  "waf": "FortiWeb (Fortinet)",
+  "kind": "content",
+  "key": null,
+  "pattern": "fgd_icon"
+ },
+ {
+  "waf": "FortiWeb (Fortinet)",
+  "kind": "content",
+  "key": null,
+  "pattern": "web.page.blocked"
+ },
+ {
+  "waf": "FortiWeb (Fortinet)",
+  "kind": "content",
+  "key": null,
+  "pattern": "url"
+ },
+ {
+  "waf": "FortiWeb (Fortinet)",
+  "kind": "content",
+  "key": null,
+  "pattern": "attack.id"
+ },
+ {
+  "waf": "FortiWeb (Fortinet)",
+  "kind": "content",
+  "key": null,
+  "pattern": "message.id"
+ },
+ {
+  "waf": "FortiWeb (Fortinet)",
+  "kind": "content",
+  "key": null,
+  "pattern": "client.ip"
+ },
+ {
+  "waf": "Azure Front Door (Microsoft)",
+  "kind": "header",
+  "key": "X-Azure-Ref",
+  "pattern": ".+?"
+ },
+ {
+  "waf": "Google Cloud App Armor (Google Cloud)",
+  "kind": "header",
+  "key": "Via",
+  "pattern": "1.1 google"
+ },
+ {
+  "waf": "GoDaddy Website Protection (GoDaddy)",
+  "kind": "content",
+  "key": null,
+  "pattern": "GoDaddy (security|website firewall)"
+ },
+ {
+  "waf": "Greywizard (Grey Wizard)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "greywizard"
+ },
+ {
+  "waf": "Greywizard (Grey Wizard)",
+  "kind": "content",
+  "key": null,
+  "pattern": "<(title|h\\d{1})>Grey Wizard"
+ },
+ {
+  "waf": "Greywizard (Grey Wizard)",
+  "kind": "content",
+  "key": null,
+  "pattern": "contact the website owner or Grey Wizard"
+ },
+ {
+  "waf": "Greywizard (Grey Wizard)",
+  "kind": "content",
+  "key": null,
+  "pattern": "We.ve detected attempted attack or non standard traffic from your ip address"
+ },
+ {
+  "waf": "Huawei Cloud Firewall (Huawei)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "HuaweiCloudWAF"
+ },
+ {
+  "waf": "Huawei Cloud Firewall (Huawei)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^HWWAFSESID="
+ },
+ {
+  "waf": "Huawei Cloud Firewall (Huawei)",
+  "kind": "content",
+  "key": null,
+  "pattern": "hwclouds\\.com"
+ },
+ {
+  "waf": "Huawei Cloud Firewall (Huawei)",
+  "kind": "content",
+  "key": null,
+  "pattern": "hws_security@"
+ },
+ {
+  "waf": "HyperGuard (Art of Defense)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^WODSESSION="
+ },
+ {
+  "waf": "DataPower (IBM)",
+  "kind": "header",
+  "key": "X-Backside-Transport",
+  "pattern": "(OK|FAIL)"
+ },
+ {
+  "waf": "Imunify360 (CloudLinux)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "imunify360.{0,10}?"
+ },
+ {
+  "waf": "Imunify360 (CloudLinux)",
+  "kind": "content",
+  "key": null,
+  "pattern": "protected.by.{0,10}?imunify360"
+ },
+ {
+  "waf": "Imunify360 (CloudLinux)",
+  "kind": "content",
+  "key": null,
+  "pattern": "powered.by.{0,10}?imunify360"
+ },
+ {
+  "waf": "Imunify360 (CloudLinux)",
+  "kind": "content",
+  "key": null,
+  "pattern": "imunify360.preloader"
+ },
+ {
+  "waf": "Incapsula (Imperva Inc.)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^incap_ses.*?="
+ },
+ {
+  "waf": "Incapsula (Imperva Inc.)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^visid_incap.*?="
+ },
+ {
+  "waf": "Incapsula (Imperva Inc.)",
+  "kind": "content",
+  "key": null,
+  "pattern": "incapsula incident id"
+ },
+ {
+  "waf": "Incapsula (Imperva Inc.)",
+  "kind": "content",
+  "key": null,
+  "pattern": "powered by incapsula"
+ },
+ {
+  "waf": "Incapsula (Imperva Inc.)",
+  "kind": "content",
+  "key": null,
+  "pattern": "/_Incapsula_Resource"
+ },
+ {
+  "waf": "IndusGuard (Indusface)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "IF_WAF"
+ },
+ {
+  "waf": "IndusGuard (Indusface)",
+  "kind": "content",
+  "key": null,
+  "pattern": "This website is secured against online attacks. Your request was blocked"
+ },
+ {
+  "waf": "Instart DX (Instart Logic)",
+  "kind": "header",
+  "key": "X-Instart-Request-ID",
+  "pattern": ".+"
+ },
+ {
+  "waf": "Instart DX (Instart Logic)",
+  "kind": "header",
+  "key": "X-Instart-Cache",
+  "pattern": ".+"
+ },
+ {
+  "waf": "Instart DX (Instart Logic)",
+  "kind": "header",
+  "key": "X-Instart-WL",
+  "pattern": ".+"
+ },
+ {
+  "waf": "Instart DX (Instart Logic)",
+  "kind": "content",
+  "key": null,
+  "pattern": "the requested url was rejected"
+ },
+ {
+  "waf": "Instart DX (Instart Logic)",
+  "kind": "content",
+  "key": null,
+  "pattern": "please consult with your administrator"
+ },
+ {
+  "waf": "Instart DX (Instart Logic)",
+  "kind": "content",
+  "key": null,
+  "pattern": "your support id is"
+ },
+ {
+  "waf": "ISA Server (Microsoft)",
+  "kind": "content",
+  "key": null,
+  "pattern": "The.{0,10}?(isa.)?server.{0,10}?denied the specified uniform resource locator \\(url\\)"
+ },
+ {
+  "waf": "Janusec Application Gateway (Janusec)",
+  "kind": "content",
+  "key": null,
+  "pattern": "janusec application gateway"
+ },
+ {
+  "waf": "Jiasule (Jiasule)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "jiasule\\-waf"
+ },
+ {
+  "waf": "Jiasule (Jiasule)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^jsl_tracking(.+)?="
+ },
+ {
+  "waf": "Jiasule (Jiasule)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "__jsluid="
+ },
+ {
+  "waf": "Jiasule (Jiasule)",
+  "kind": "content",
+  "key": null,
+  "pattern": "notice\\-jiasule"
+ },
+ {
+  "waf": "Jiasule (Jiasule)",
+  "kind": "content",
+  "key": null,
+  "pattern": "static\\.jiasule\\.com"
+ },
+ {
+  "waf": "Kemp LoadMaster (Progress Software)",
+  "kind": "header",
+  "key": "X-ServedBy",
+  "pattern": "KEMP-LM"
+ },
+ {
+  "waf": "Kemp LoadMaster (Progress Software)",
+  "kind": "content",
+  "key": null,
+  "pattern": "<title>403 Forbidden</title>"
+ },
+ {
+  "waf": "KeyCDN (KeyCDN)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "KeyCDN"
+ },
+ {
+  "waf": "KS-WAF (KnownSec)",
+  "kind": "content",
+  "key": null,
+  "pattern": "/ks[-_]waf[-_]error\\.png"
+ },
+ {
+  "waf": "Kona SiteDefender (Akamai)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "AkamaiGHost"
+ },
+ {
+  "waf": "Kona SiteDefender (Akamai)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "AkamaiGHost"
+ },
+ {
+  "waf": "LimeLight CDN (LimeLight)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^limelight"
+ },
+ {
+  "waf": "LimeLight CDN (LimeLight)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^l[mg]_sessid="
+ },
+ {
+  "waf": "Link11 WAAP (Link11)",
+  "kind": "header",
+  "key": "server",
+  "pattern": "rhino-core-shield"
+ },
+ {
+  "waf": "LiteSpeed (LiteSpeed Technologies)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "LiteSpeed"
+ },
+ {
+  "waf": "LiteSpeed (LiteSpeed Technologies)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Proudly powered by litespeed web server"
+ },
+ {
+  "waf": "LiteSpeed (LiteSpeed Technologies)",
+  "kind": "content",
+  "key": null,
+  "pattern": "www\\.litespeedtech\\.com/error\\-page"
+ },
+ {
+  "waf": "Malcare (Inactiv)",
+  "kind": "content",
+  "key": null,
+  "pattern": "firewall.{0,15}?powered.by.{0,15}?malcare.{0,15}?pro"
+ },
+ {
+  "waf": "Malcare (Inactiv)",
+  "kind": "content",
+  "key": null,
+  "pattern": "blocked because of malicious activities"
+ },
+ {
+  "waf": "MaxCDN (MaxCDN)",
+  "kind": "header",
+  "key": "X-CDN",
+  "pattern": "maxcdn"
+ },
+ {
+  "waf": "Mission Control Shield (Mission Control)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "Mission Control Application Shield"
+ },
+ {
+  "waf": "ModSecurity (SpiderLabs)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "(mod_security|Mod_Security|NOYB)"
+ },
+ {
+  "waf": "ModSecurity (SpiderLabs)",
+  "kind": "content",
+  "key": null,
+  "pattern": "This error was generated by Mod.?Security"
+ },
+ {
+  "waf": "ModSecurity (SpiderLabs)",
+  "kind": "content",
+  "key": null,
+  "pattern": "rules of the mod.security.module"
+ },
+ {
+  "waf": "ModSecurity (SpiderLabs)",
+  "kind": "content",
+  "key": null,
+  "pattern": "mod.security.rules triggered"
+ },
+ {
+  "waf": "ModSecurity (SpiderLabs)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Protected by Mod.?Security"
+ },
+ {
+  "waf": "ModSecurity (SpiderLabs)",
+  "kind": "content",
+  "key": null,
+  "pattern": "/modsecurity[\\-_]errorpage/"
+ },
+ {
+  "waf": "ModSecurity (SpiderLabs)",
+  "kind": "content",
+  "key": null,
+  "pattern": "modsecurity iis"
+ },
+ {
+  "waf": "NAXSI (NBS Systems)",
+  "kind": "header",
+  "key": "X-Data-Origin",
+  "pattern": "^naxsi(.+)?"
+ },
+ {
+  "waf": "NAXSI (NBS Systems)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "naxsi(.+)?"
+ },
+ {
+  "waf": "NAXSI (NBS Systems)",
+  "kind": "content",
+  "key": null,
+  "pattern": "blocked by naxsi"
+ },
+ {
+  "waf": "NAXSI (NBS Systems)",
+  "kind": "content",
+  "key": null,
+  "pattern": "naxsi blocked information"
+ },
+ {
+  "waf": "Nemesida (PentestIt)",
+  "kind": "content",
+  "key": null,
+  "pattern": "@?nemesida(\\-security)?\\.com"
+ },
+ {
+  "waf": "Nemesida (PentestIt)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Suspicious activity detected.{0,10}?Access to the site is blocked"
+ },
+ {
+  "waf": "Nemesida (PentestIt)",
+  "kind": "content",
+  "key": null,
+  "pattern": "nwaf@"
+ },
+ {
+  "waf": "NetContinuum (Barracuda Networks)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^NCI__SessionId="
+ },
+ {
+  "waf": "NetScaler AppFirewall (Citrix Systems)",
+  "kind": "header",
+  "key": "Via",
+  "pattern": "NS\\-CACHE"
+ },
+ {
+  "waf": "NetScaler AppFirewall (Citrix Systems)",
+  "kind": "header",
+  "key": "Cneonction",
+  "pattern": "^(keep alive|close)"
+ },
+ {
+  "waf": "NetScaler AppFirewall (Citrix Systems)",
+  "kind": "header",
+  "key": "nnCoection",
+  "pattern": "^(keep alive|close)"
+ },
+ {
+  "waf": "NetScaler AppFirewall (Citrix Systems)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^(ns_af=|citrix_ns_id|NSC_)"
+ },
+ {
+  "waf": "NetScaler AppFirewall (Citrix Systems)",
+  "kind": "content",
+  "key": null,
+  "pattern": "(NS Transaction|AppFW Session) id"
+ },
+ {
+  "waf": "NetScaler AppFirewall (Citrix Systems)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Violation Category.{0,5}?APPFW_"
+ },
+ {
+  "waf": "NetScaler AppFirewall (Citrix Systems)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Citrix\\|NetScaler"
+ },
+ {
+  "waf": "NevisProxy (AdNovum)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^Navajo"
+ },
+ {
+  "waf": "NevisProxy (AdNovum)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^NP_ID"
+ },
+ {
+  "waf": "Newdefend (NewDefend)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "Newdefend"
+ },
+ {
+  "waf": "Newdefend (NewDefend)",
+  "kind": "content",
+  "key": null,
+  "pattern": "www\\.newdefend\\.com/feedback"
+ },
+ {
+  "waf": "Newdefend (NewDefend)",
+  "kind": "content",
+  "key": null,
+  "pattern": "/nd\\-block/"
+ },
+ {
+  "waf": "NexusGuard Firewall (NexusGuard)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Powered by Nexusguard"
+ },
+ {
+  "waf": "NexusGuard Firewall (NexusGuard)",
+  "kind": "content",
+  "key": null,
+  "pattern": "nexusguard\\.com/wafpage/.+#\\d{3};"
+ },
+ {
+  "waf": "NinjaFirewall (NinTechNet)",
+  "kind": "content",
+  "key": null,
+  "pattern": "<title>NinjaFirewall.{0,10}?\\d{3}.forbidden"
+ },
+ {
+  "waf": "NinjaFirewall (NinTechNet)",
+  "kind": "content",
+  "key": null,
+  "pattern": "For security reasons?.{0,10}?it was blocked and logged"
+ },
+ {
+  "waf": "NSFocus (NSFocus Global Inc.)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "NSFocus"
+ },
+ {
+  "waf": "NullDDoS Protection (NullDDoS)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "NullDDoS(.System)?"
+ },
+ {
+  "waf": "OnMessage Shield (BlackBaud)",
+  "kind": "header",
+  "key": "X-Engine",
+  "pattern": "onMessage Shield"
+ },
+ {
+  "waf": "OnMessage Shield (BlackBaud)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Blackbaud K\\-12 conducts routine maintenance"
+ },
+ {
+  "waf": "OnMessage Shield (BlackBaud)",
+  "kind": "content",
+  "key": null,
+  "pattern": "onMessage SHEILD"
+ },
+ {
+  "waf": "OnMessage Shield (BlackBaud)",
+  "kind": "content",
+  "key": null,
+  "pattern": "maintenance\\.blackbaud\\.com"
+ },
+ {
+  "waf": "OnMessage Shield (BlackBaud)",
+  "kind": "content",
+  "key": null,
+  "pattern": "status\\.blackbaud\\.com"
+ },
+ {
+  "waf": "Open-Resty Lua Nginx (FLOSS)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "^openresty/[0-9\\.]+?"
+ },
+ {
+  "waf": "Open-Resty Lua Nginx (FLOSS)",
+  "kind": "content",
+  "key": null,
+  "pattern": "openresty/[0-9\\.]+?"
+ },
+ {
+  "waf": "Oracle Cloud (Oracle)",
+  "kind": "content",
+  "key": null,
+  "pattern": "<title>fw_error_www"
+ },
+ {
+  "waf": "Oracle Cloud (Oracle)",
+  "kind": "content",
+  "key": null,
+  "pattern": "src=\\\"/oralogo_small\\.gif\\\""
+ },
+ {
+  "waf": "Oracle Cloud (Oracle)",
+  "kind": "content",
+  "key": null,
+  "pattern": "www\\.oracleimg\\.com/us/assets/metrics/ora_ocom\\.js"
+ },
+ {
+  "waf": "Palo Alto Next Gen Firewall (Palo Alto Networks)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Download of virus.spyware blocked"
+ },
+ {
+  "waf": "Palo Alto Next Gen Firewall (Palo Alto Networks)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Palo Alto Next Generation Security Platform"
+ },
+ {
+  "waf": "360PanYun (360 Technologies)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "panyun"
+ },
+ {
+  "waf": "360PanYun (360 Technologies)",
+  "kind": "header",
+  "key": "X-Panyun-Request-ID",
+  "pattern": ".+?"
+ },
+ {
+  "waf": "360PanYun (360 Technologies)",
+  "kind": "header",
+  "key": "X-Panyun-Error-Reason",
+  "pattern": ".+?"
+ },
+ {
+  "waf": "360PanYun (360 Technologies)",
+  "kind": "header",
+  "key": "X-Panyun-Error-Step",
+  "pattern": ".+?"
+ },
+ {
+  "waf": "PentaWAF (Global Network Services)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "PentaWaf(/[0-9\\.]+)?"
+ },
+ {
+  "waf": "PentaWAF (Global Network Services)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Penta.?Waf/[0-9\\.]+?.server"
+ },
+ {
+  "waf": "PerimeterX (PerimeterX)",
+  "kind": "content",
+  "key": null,
+  "pattern": "www\\.perimeterx\\.(com|net)/whywasiblocked"
+ },
+ {
+  "waf": "PerimeterX (PerimeterX)",
+  "kind": "content",
+  "key": null,
+  "pattern": "client\\.perimeterx\\.(net|com)"
+ },
+ {
+  "waf": "PerimeterX (PerimeterX)",
+  "kind": "content",
+  "key": null,
+  "pattern": "denied because we believe you are using automation tools"
+ },
+ {
+  "waf": "pkSecurity IDS (pkSec)",
+  "kind": "content",
+  "key": null,
+  "pattern": "pk.?Security.?Module"
+ },
+ {
+  "waf": "pkSecurity IDS (pkSec)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Security.Alert"
+ },
+ {
+  "waf": "pkSecurity IDS (pkSec)",
+  "kind": "content",
+  "key": null,
+  "pattern": "As this could be a potential hack attack"
+ },
+ {
+  "waf": "pkSecurity IDS (pkSec)",
+  "kind": "content",
+  "key": null,
+  "pattern": "A safety critical (call|request) was (detected|discovered) and blocked"
+ },
+ {
+  "waf": "pkSecurity IDS (pkSec)",
+  "kind": "content",
+  "key": null,
+  "pattern": "maximum number of reloads per minute and prevented access"
+ },
+ {
+  "waf": "PowerCDN (PowerCDN)",
+  "kind": "header",
+  "key": "Via",
+  "pattern": "(.*)?powercdn.com(.*)?"
+ },
+ {
+  "waf": "PowerCDN (PowerCDN)",
+  "kind": "header",
+  "key": "X-Cache",
+  "pattern": "(.*)?powercdn.com(.*)?"
+ },
+ {
+  "waf": "PowerCDN (PowerCDN)",
+  "kind": "header",
+  "key": "X-CDN",
+  "pattern": "PowerCDN"
+ },
+ {
+  "waf": "Profense (ArmorLogic)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "Profense"
+ },
+ {
+  "waf": "Profense (ArmorLogic)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^PLBSID="
+ },
+ {
+  "waf": "PT Application Firewall (Positive Technologies)",
+  "kind": "content",
+  "key": null,
+  "pattern": "<h1.{0,10}?Forbidden"
+ },
+ {
+  "waf": "PT Application Firewall (Positive Technologies)",
+  "kind": "content",
+  "key": null,
+  "pattern": "<pre>Request.ID:.{0,10}?\\d{4}\\-(\\d{2})+.{0,35}?pre>"
+ },
+ {
+  "waf": "Puhui (Puhui)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "Puhui[\\-_]?WAF"
+ },
+ {
+  "waf": "Qcloud (Tencent Cloud)",
+  "kind": "content",
+  "key": null,
+  "pattern": "\u817e\u8baf\u4e91Web\u5e94\u7528\u9632\u706b\u5899"
+ },
+ {
+  "waf": "Qiniu (Qiniu CDN)",
+  "kind": "header",
+  "key": "X-Qiniu-CDN",
+  "pattern": "\\d+?"
+ },
+ {
+  "waf": "Qrator (Qrator)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "QRATOR"
+ },
+ {
+  "waf": "AppWall (Radware)",
+  "kind": "header",
+  "key": "X-SL-CompState",
+  "pattern": ".+"
+ },
+ {
+  "waf": "AppWall (Radware)",
+  "kind": "content",
+  "key": null,
+  "pattern": "CloudWebSec\\.radware\\.com"
+ },
+ {
+  "waf": "AppWall (Radware)",
+  "kind": "content",
+  "key": null,
+  "pattern": "because we have detected unauthorized activity"
+ },
+ {
+  "waf": "AppWall (Radware)",
+  "kind": "content",
+  "key": null,
+  "pattern": "<title>Unauthorized Request Blocked"
+ },
+ {
+  "waf": "AppWall (Radware)",
+  "kind": "content",
+  "key": null,
+  "pattern": "if you believe that there has been some mistake"
+ },
+ {
+  "waf": "AppWall (Radware)",
+  "kind": "content",
+  "key": null,
+  "pattern": "\\?Subject=Security Page.{0,10}?Case Number"
+ },
+ {
+  "waf": "Reblaze (Reblaze)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "Reblaze Secure Web Gateway"
+ },
+ {
+  "waf": "Reblaze (Reblaze)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^rbzid"
+ },
+ {
+  "waf": "Reblaze (Reblaze)",
+  "kind": "content",
+  "key": null,
+  "pattern": "current session has been terminated"
+ },
+ {
+  "waf": "Reblaze (Reblaze)",
+  "kind": "content",
+  "key": null,
+  "pattern": "do not hesitate to contact us"
+ },
+ {
+  "waf": "Reblaze (Reblaze)",
+  "kind": "content",
+  "key": null,
+  "pattern": "access denied \\(\\d{3}\\)"
+ },
+ {
+  "waf": "Reflected Networks (Reflected Networks)",
+  "kind": "content",
+  "key": null,
+  "pattern": "<img class=\"logo loader\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAbgAAABHCAIAAAD6G8WcAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyRpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw"
+ },
+ {
+  "waf": "Reflected Networks (Reflected Networks)",
+  "kind": "content",
+  "key": null,
+  "pattern": "content=\"Request is denied\""
+ },
+ {
+  "waf": "Reflected Networks (Reflected Networks)",
+  "kind": "content",
+  "key": null,
+  "pattern": "<title>Forbidden</title>"
+ },
+ {
+  "waf": "RSFirewall (RSJoomla!)",
+  "kind": "content",
+  "key": null,
+  "pattern": "com_rsfirewall_(\\d{3}_forbidden|event)?"
+ },
+ {
+  "waf": "RequestValidationMode (Microsoft)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Request Validation has detected a potentially dangerous client input"
+ },
+ {
+  "waf": "RequestValidationMode (Microsoft)",
+  "kind": "content",
+  "key": null,
+  "pattern": "ASP\\.NET has detected data in the request"
+ },
+ {
+  "waf": "RequestValidationMode (Microsoft)",
+  "kind": "content",
+  "key": null,
+  "pattern": "HttpRequestValidationException"
+ },
+ {
+  "waf": "Sabre Firewall (Sabre)",
+  "kind": "content",
+  "key": null,
+  "pattern": "dxsupport\\.sabre\\.com"
+ },
+ {
+  "waf": "Sabre Firewall (Sabre)",
+  "kind": "content",
+  "key": null,
+  "pattern": "<title>Application Firewall Error"
+ },
+ {
+  "waf": "Sabre Firewall (Sabre)",
+  "kind": "content",
+  "key": null,
+  "pattern": "add some important details to the email for us to investigate"
+ },
+ {
+  "waf": "Safe3 Web Firewall (Safe3)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "Safe3 Web Firewall"
+ },
+ {
+  "waf": "Safe3 Web Firewall (Safe3)",
+  "kind": "header",
+  "key": "X-Powered-By",
+  "pattern": "Safe3WAF/[\\.0-9]+?"
+ },
+ {
+  "waf": "Safe3 Web Firewall (Safe3)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Safe3waf/[0-9\\.]+?"
+ },
+ {
+  "waf": "Safedog (SafeDog)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "Safedog"
+ },
+ {
+  "waf": "Safedog (SafeDog)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^safedog\\-flow\\-item="
+ },
+ {
+  "waf": "Safedog (SafeDog)",
+  "kind": "content",
+  "key": null,
+  "pattern": "safedogsite/broswer_logo\\.jpg"
+ },
+ {
+  "waf": "Safedog (SafeDog)",
+  "kind": "content",
+  "key": null,
+  "pattern": "404\\.safedog\\.cn/sitedog_stat.html"
+ },
+ {
+  "waf": "Safedog (SafeDog)",
+  "kind": "content",
+  "key": null,
+  "pattern": "404\\.safedog\\.cn/images/safedogsite/head\\.png"
+ },
+ {
+  "waf": "Safeline (Chaitin Tech.)",
+  "kind": "content",
+  "key": null,
+  "pattern": "safeline|<!\\-\\-\\sevent id:"
+ },
+ {
+  "waf": "Scutum (Secure Sky Technology Inc.)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "Scutum"
+ },
+ {
+  "waf": "SecKing (SecKing)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "secking(.?waf)?"
+ },
+ {
+  "waf": "SecuPress WP Security (SecuPress)",
+  "kind": "content",
+  "key": null,
+  "pattern": "<(title|h\\d{1})>SecuPress"
+ },
+ {
+  "waf": "Secure Entry (United Security Providers)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "Secure Entry Server"
+ },
+ {
+  "waf": "eEye SecureIIS (BeyondTrust)",
+  "kind": "content",
+  "key": null,
+  "pattern": "SecureIIS is an internet security application"
+ },
+ {
+  "waf": "eEye SecureIIS (BeyondTrust)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Download SecureIIS Personal Edition"
+ },
+ {
+  "waf": "eEye SecureIIS (BeyondTrust)",
+  "kind": "content",
+  "key": null,
+  "pattern": "https?://www\\.eeye\\.com/Secure\\-?IIS"
+ },
+ {
+  "waf": "SecureSphere (Imperva Inc.)",
+  "kind": "content",
+  "key": null,
+  "pattern": "<(title|h2)>Error"
+ },
+ {
+  "waf": "SecureSphere (Imperva Inc.)",
+  "kind": "content",
+  "key": null,
+  "pattern": "The incident ID is"
+ },
+ {
+  "waf": "SecureSphere (Imperva Inc.)",
+  "kind": "content",
+  "key": null,
+  "pattern": "This page can't be displayed"
+ },
+ {
+  "waf": "SecureSphere (Imperva Inc.)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Contact support for additional information"
+ },
+ {
+  "waf": "SEnginx (Neusoft)",
+  "kind": "content",
+  "key": null,
+  "pattern": "SENGINX\\-ROBOT\\-MITIGATION"
+ },
+ {
+  "waf": "ServerDefender VP (Port80 Software)",
+  "kind": "header",
+  "key": "X-Pint",
+  "pattern": "p(ort\\-)?80"
+ },
+ {
+  "waf": "Shadow Daemon (Zecure)",
+  "kind": "content",
+  "key": null,
+  "pattern": "<h\\d{1}>\\d{3}.forbidden<.h\\d{1}>"
+ },
+ {
+  "waf": "Shadow Daemon (Zecure)",
+  "kind": "content",
+  "key": null,
+  "pattern": "request forbidden by administrative rules"
+ },
+ {
+  "waf": "Shieldon Firewall (Shieldon.io)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Please solve CAPTCHA"
+ },
+ {
+  "waf": "Shieldon Firewall (Shieldon.io)",
+  "kind": "content",
+  "key": null,
+  "pattern": "shieldon_captcha"
+ },
+ {
+  "waf": "Shieldon Firewall (Shieldon.io)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Unusual behavior detected"
+ },
+ {
+  "waf": "Shieldon Firewall (Shieldon.io)",
+  "kind": "content",
+  "key": null,
+  "pattern": "status-user-info"
+ },
+ {
+  "waf": "Shieldon Firewall (Shieldon.io)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Access denied"
+ },
+ {
+  "waf": "Shieldon Firewall (Shieldon.io)",
+  "kind": "content",
+  "key": null,
+  "pattern": "The IP address you are using has been blocked."
+ },
+ {
+  "waf": "Shieldon Firewall (Shieldon.io)",
+  "kind": "content",
+  "key": null,
+  "pattern": "status-user-info"
+ },
+ {
+  "waf": "Shieldon Firewall (Shieldon.io)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Please line up"
+ },
+ {
+  "waf": "Shieldon Firewall (Shieldon.io)",
+  "kind": "content",
+  "key": null,
+  "pattern": "This page is limiting the number of people online. Please wait a moment."
+ },
+ {
+  "waf": "Shield Security (One Dollar Plugin)",
+  "kind": "content",
+  "key": null,
+  "pattern": "You were blocked by the Shield"
+ },
+ {
+  "waf": "Shield Security (One Dollar Plugin)",
+  "kind": "content",
+  "key": null,
+  "pattern": "remaining transgression\\(s\\) against this site"
+ },
+ {
+  "waf": "Shield Security (One Dollar Plugin)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Something in the URL.{0,5}?Form or Cookie data wasn\\'t appropriate"
+ },
+ {
+  "waf": "SiteGround (SiteGround)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Our system thinks you might be a robot!"
+ },
+ {
+  "waf": "SiteGround (SiteGround)",
+  "kind": "content",
+  "key": null,
+  "pattern": "access is restricted due to a security rule"
+ },
+ {
+  "waf": "SiteGuard (EG Secure Solutions Inc.)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Powered by SiteGuard"
+ },
+ {
+  "waf": "SiteGuard (EG Secure Solutions Inc.)",
+  "kind": "content",
+  "key": null,
+  "pattern": "The server refuse to browse the page"
+ },
+ {
+  "waf": "Sitelock (TrueShield)",
+  "kind": "content",
+  "key": null,
+  "pattern": "SiteLock will remember you"
+ },
+ {
+  "waf": "Sitelock (TrueShield)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Sitelock is leader in Business Website Security Services"
+ },
+ {
+  "waf": "Sitelock (TrueShield)",
+  "kind": "content",
+  "key": null,
+  "pattern": "sitelock[_\\-]shield([_\\-]logo|[\\-_]badge)?"
+ },
+ {
+  "waf": "Sitelock (TrueShield)",
+  "kind": "content",
+  "key": null,
+  "pattern": "SiteLock incident ID"
+ },
+ {
+  "waf": "SonicWall (Dell)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "SonicWALL"
+ },
+ {
+  "waf": "SonicWall (Dell)",
+  "kind": "content",
+  "key": null,
+  "pattern": "<(title|h\\d{1})>Web Site Blocked"
+ },
+ {
+  "waf": "SonicWall (Dell)",
+  "kind": "content",
+  "key": null,
+  "pattern": "\\+?nsa_banner"
+ },
+ {
+  "waf": "UTM Web Protection (Sophos)",
+  "kind": "content",
+  "key": null,
+  "pattern": "www\\.sophos\\.com"
+ },
+ {
+  "waf": "UTM Web Protection (Sophos)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Powered by.?(Sophos)? UTM Web Protection"
+ },
+ {
+  "waf": "UTM Web Protection (Sophos)",
+  "kind": "content",
+  "key": null,
+  "pattern": "<title>Access to the requested URL was blocked"
+ },
+ {
+  "waf": "UTM Web Protection (Sophos)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Access to the requested URL was blocked"
+ },
+ {
+  "waf": "UTM Web Protection (Sophos)",
+  "kind": "content",
+  "key": null,
+  "pattern": "incident was logged with the following log identifier"
+ },
+ {
+  "waf": "UTM Web Protection (Sophos)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Inbound Anomaly Score exceeded"
+ },
+ {
+  "waf": "UTM Web Protection (Sophos)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Your cache administrator is"
+ },
+ {
+  "waf": "Squarespace (Squarespace)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "Squarespace"
+ },
+ {
+  "waf": "Squarespace (Squarespace)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^SS_ANALYTICS_ID="
+ },
+ {
+  "waf": "Squarespace (Squarespace)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^SS_MATTR="
+ },
+ {
+  "waf": "Squarespace (Squarespace)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^SS_MID="
+ },
+ {
+  "waf": "Squarespace (Squarespace)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "SS_CVT="
+ },
+ {
+  "waf": "Squarespace (Squarespace)",
+  "kind": "content",
+  "key": null,
+  "pattern": "status\\.squarespace\\.com"
+ },
+ {
+  "waf": "Squarespace (Squarespace)",
+  "kind": "content",
+  "key": null,
+  "pattern": "BRICK\\-\\d{2}"
+ },
+ {
+  "waf": "SquidProxy IDS (SquidProxy)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "squid(/[0-9\\.]+)?"
+ },
+ {
+  "waf": "SquidProxy IDS (SquidProxy)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Access control configuration prevents your request"
+ },
+ {
+  "waf": "StackPath (StackPath)",
+  "kind": "content",
+  "key": null,
+  "pattern": "<title>StackPath[^<]+</title>"
+ },
+ {
+  "waf": "StackPath (StackPath)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Protected by <a href=\"https?:\\/\\/(?:www\\.)?stackpath\\.com\\/\"[^>]+>StackPath"
+ },
+ {
+  "waf": "StackPath (StackPath)",
+  "kind": "content",
+  "key": null,
+  "pattern": "is using a security service for protection against online attacks"
+ },
+ {
+  "waf": "StackPath (StackPath)",
+  "kind": "content",
+  "key": null,
+  "pattern": "An action has triggered the service and blocked your request"
+ },
+ {
+  "waf": "Sucuri CloudProxy (Sucuri Inc.)",
+  "kind": "header",
+  "key": "X-Sucuri-ID",
+  "pattern": ".+?"
+ },
+ {
+  "waf": "Sucuri CloudProxy (Sucuri Inc.)",
+  "kind": "header",
+  "key": "X-Sucuri-Cache",
+  "pattern": ".+?"
+ },
+ {
+  "waf": "Sucuri CloudProxy (Sucuri Inc.)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "Sucuri(\\-Cloudproxy)?"
+ },
+ {
+  "waf": "Sucuri CloudProxy (Sucuri Inc.)",
+  "kind": "header",
+  "key": "X-Sucuri-Block",
+  "pattern": ".+?"
+ },
+ {
+  "waf": "Sucuri CloudProxy (Sucuri Inc.)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Access Denied.{0,6}?Sucuri Website Firewall"
+ },
+ {
+  "waf": "Sucuri CloudProxy (Sucuri Inc.)",
+  "kind": "content",
+  "key": null,
+  "pattern": "<title>Sucuri WebSite Firewall.{0,6}?(CloudProxy)?.{0,6}?Access Denied"
+ },
+ {
+  "waf": "Sucuri CloudProxy (Sucuri Inc.)",
+  "kind": "content",
+  "key": null,
+  "pattern": "sucuri\\.net/privacy\\-policy"
+ },
+ {
+  "waf": "Sucuri CloudProxy (Sucuri Inc.)",
+  "kind": "content",
+  "key": null,
+  "pattern": "cdn\\.sucuri\\.net/sucuri[-_]firewall[-_]block\\.css"
+ },
+ {
+  "waf": "Sucuri CloudProxy (Sucuri Inc.)",
+  "kind": "content",
+  "key": null,
+  "pattern": "cloudproxy@sucuri\\.net"
+ },
+ {
+  "waf": "Tencent Cloud Firewall (Tencent Technologies)",
+  "kind": "content",
+  "key": null,
+  "pattern": "waf\\.tencent\\-?cloud\\.com/"
+ },
+ {
+  "waf": "Tencent Cloud Firewall (Tencent Technologies)",
+  "kind": "content",
+  "key": null,
+  "pattern": "window\\.location\\.href.{1,3}?https?://waf.tencent(?:-?cloud)?.com/(?:403|501)page\\.html"
+ },
+ {
+  "waf": "Teros (Citrix Systems)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^st8id="
+ },
+ {
+  "waf": "ThreatX (A10 Networks)",
+  "kind": "header",
+  "key": "X-Request-Id",
+  "pattern": ".*"
+ },
+ {
+  "waf": "ThreatX (A10 Networks)",
+  "kind": "content",
+  "key": null,
+  "pattern": "^Forbidden - ID: ([a-fA-F0-9]{32})$"
+ },
+ {
+  "waf": "TransIP Web Firewall (TransIP)",
+  "kind": "header",
+  "key": "X-TransIP-Backend",
+  "pattern": ".+"
+ },
+ {
+  "waf": "TransIP Web Firewall (TransIP)",
+  "kind": "header",
+  "key": "X-TransIP-Balancer",
+  "pattern": ".+"
+ },
+ {
+  "waf": "UEWaf (UCloud)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "uewaf(/[0-9\\.]+)?"
+ },
+ {
+  "waf": "UEWaf (UCloud)",
+  "kind": "content",
+  "key": null,
+  "pattern": "/uewaf_deny_pages/default/img/"
+ },
+ {
+  "waf": "UEWaf (UCloud)",
+  "kind": "content",
+  "key": null,
+  "pattern": "ucloud\\.cn"
+ },
+ {
+  "waf": "URLMaster SecurityCheck (iFinity/DotNetNuke)",
+  "kind": "header",
+  "key": "X-UrlMaster-Debug",
+  "pattern": ".+"
+ },
+ {
+  "waf": "URLMaster SecurityCheck (iFinity/DotNetNuke)",
+  "kind": "header",
+  "key": "X-UrlMaster-Ex",
+  "pattern": ".+"
+ },
+ {
+  "waf": "URLMaster SecurityCheck (iFinity/DotNetNuke)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Ur[li]RewriteModule"
+ },
+ {
+  "waf": "URLMaster SecurityCheck (iFinity/DotNetNuke)",
+  "kind": "content",
+  "key": null,
+  "pattern": "SecurityCheck"
+ },
+ {
+  "waf": "URLScan (Microsoft)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Rejected[-_]By[_-]UrlScan"
+ },
+ {
+  "waf": "URLScan (Microsoft)",
+  "kind": "content",
+  "key": null,
+  "pattern": "A custom filter or module.{0,4}?such as URLScan"
+ },
+ {
+  "waf": "Variti (Variti)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "Variti(?:\\/[a-z0-9\\.\\-]+)?"
+ },
+ {
+  "waf": "Varnish (OWASP)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Request rejected by xVarnish\\-WAF"
+ },
+ {
+  "waf": "Vercel WAF (Vercel)",
+  "kind": "content",
+  "key": null,
+  "pattern": "<title>Vercel Security Checkpoint</title>"
+ },
+ {
+  "waf": "Vercel WAF (Vercel)",
+  "kind": "content",
+  "key": null,
+  "pattern": "/vercel/security/"
+ },
+ {
+  "waf": "Viettel (Cloudrity)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Access Denied.{0,10}?Viettel WAF"
+ },
+ {
+  "waf": "Viettel (Cloudrity)",
+  "kind": "content",
+  "key": null,
+  "pattern": "cloudrity\\.com\\.(vn)?/"
+ },
+ {
+  "waf": "Viettel (Cloudrity)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Viettel WAF System"
+ },
+ {
+  "waf": "VirusDie (VirusDie LLC)",
+  "kind": "content",
+  "key": null,
+  "pattern": "cdn\\.virusdie\\.ru/splash/firewallstop\\.png"
+ },
+ {
+  "waf": "VirusDie (VirusDie LLC)",
+  "kind": "content",
+  "key": null,
+  "pattern": "copy.{0,10}?Virusdie\\.ru"
+ },
+ {
+  "waf": "Wallarm (Wallarm Inc.)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "nginx[\\-_]wallarm"
+ },
+ {
+  "waf": "WatchGuard (WatchGuard Technologies)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "WatchGuard"
+ },
+ {
+  "waf": "WatchGuard (WatchGuard Technologies)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Request denied by WatchGuard Firewall"
+ },
+ {
+  "waf": "WatchGuard (WatchGuard Technologies)",
+  "kind": "content",
+  "key": null,
+  "pattern": "WatchGuard Technologies Inc\\."
+ },
+ {
+  "waf": "WebARX (WebARX Security Solutions)",
+  "kind": "content",
+  "key": null,
+  "pattern": "WebARX.{0,10}?Web Application Firewall"
+ },
+ {
+  "waf": "WebARX (WebARX Security Solutions)",
+  "kind": "content",
+  "key": null,
+  "pattern": "www\\.webarxsecurity\\.com"
+ },
+ {
+  "waf": "WebARX (WebARX Security Solutions)",
+  "kind": "content",
+  "key": null,
+  "pattern": "/wp\\-content/plugins/webarx/includes/"
+ },
+ {
+  "waf": "WebKnight (AQTRONIX)",
+  "kind": "content",
+  "key": null,
+  "pattern": "WebKnight Application Firewall Alert"
+ },
+ {
+  "waf": "WebKnight (AQTRONIX)",
+  "kind": "content",
+  "key": null,
+  "pattern": "What is webknight\\?"
+ },
+ {
+  "waf": "WebKnight (AQTRONIX)",
+  "kind": "content",
+  "key": null,
+  "pattern": "AQTRONIX WebKnight is an application firewall"
+ },
+ {
+  "waf": "WebKnight (AQTRONIX)",
+  "kind": "content",
+  "key": null,
+  "pattern": "WebKnight will take over and protect"
+ },
+ {
+  "waf": "WebKnight (AQTRONIX)",
+  "kind": "content",
+  "key": null,
+  "pattern": "aqtronix\\.com/WebKnight"
+ },
+ {
+  "waf": "WebKnight (AQTRONIX)",
+  "kind": "content",
+  "key": null,
+  "pattern": "AQTRONIX.{0,10}?WebKnight"
+ },
+ {
+  "waf": "WebLand (WebLand)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "protected by webland"
+ },
+ {
+  "waf": "RayWAF (WebRay Solutions)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "WebRay\\-WAF"
+ },
+ {
+  "waf": "RayWAF (WebRay Solutions)",
+  "kind": "header",
+  "key": "DrivedBy",
+  "pattern": "RaySrv.RayEng/[0-9\\.]+?"
+ },
+ {
+  "waf": "WebSEAL (IBM)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "WebSEAL"
+ },
+ {
+  "waf": "WebSEAL (IBM)",
+  "kind": "content",
+  "key": null,
+  "pattern": "This is a WebSEAL error message template file"
+ },
+ {
+  "waf": "WebSEAL (IBM)",
+  "kind": "content",
+  "key": null,
+  "pattern": "WebSEAL server received an invalid HTTP request"
+ },
+ {
+  "waf": "WebTotem (WebTotem)",
+  "kind": "content",
+  "key": null,
+  "pattern": "The current request was blocked.{0,8}?>WebTotem"
+ },
+ {
+  "waf": "West263 CDN (West263CDN)",
+  "kind": "header",
+  "key": "X-Cache",
+  "pattern": "WS?T263CDN"
+ },
+ {
+  "waf": "Wordfence (Defiant)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "wf[_\\-]?WAF"
+ },
+ {
+  "waf": "Wordfence (Defiant)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Generated by Wordfence"
+ },
+ {
+  "waf": "Wordfence (Defiant)",
+  "kind": "content",
+  "key": null,
+  "pattern": "broke one of (the )?Wordfence (advanced )?blocking rules"
+ },
+ {
+  "waf": "Wordfence (Defiant)",
+  "kind": "content",
+  "key": null,
+  "pattern": "/plugins/wordfence"
+ },
+ {
+  "waf": "wpmudev WAF (Incsub)",
+  "kind": "content",
+  "key": null,
+  "pattern": "href=\"http(s)?.\\/\\/wpmudev.com\\/.{0,15}?"
+ },
+ {
+  "waf": "wpmudev WAF (Incsub)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Click on the Logs tab, then the WAF Log."
+ },
+ {
+  "waf": "wpmudev WAF (Incsub)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Choose your site from the list"
+ },
+ {
+  "waf": "wpmudev WAF (Incsub)",
+  "kind": "content",
+  "key": null,
+  "pattern": "<h1>Whoops, this request has been blocked!"
+ },
+ {
+  "waf": "wpmudev WAF (Incsub)",
+  "kind": "content",
+  "key": null,
+  "pattern": "This request has been deemed suspicious"
+ },
+ {
+  "waf": "wpmudev WAF (Incsub)",
+  "kind": "content",
+  "key": null,
+  "pattern": "possible attack on our servers."
+ },
+ {
+  "waf": "WTS-WAF (WTS)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "wts/[0-9\\.]+?"
+ },
+ {
+  "waf": "WTS-WAF (WTS)",
+  "kind": "content",
+  "key": null,
+  "pattern": "<(title|h\\d{1})>WTS\\-WAF"
+ },
+ {
+  "waf": "360WangZhanBao (360 Technologies)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "qianxin\\-waf"
+ },
+ {
+  "waf": "360WangZhanBao (360 Technologies)",
+  "kind": "header",
+  "key": "WZWS-Ray",
+  "pattern": ".+?"
+ },
+ {
+  "waf": "360WangZhanBao (360 Technologies)",
+  "kind": "header",
+  "key": "X-Powered-By-360WZB",
+  "pattern": ".+?"
+ },
+ {
+  "waf": "360WangZhanBao (360 Technologies)",
+  "kind": "content",
+  "key": null,
+  "pattern": "wzws\\-waf\\-cgi/"
+ },
+ {
+  "waf": "360WangZhanBao (360 Technologies)",
+  "kind": "content",
+  "key": null,
+  "pattern": "wangshan\\.360\\.cn"
+ },
+ {
+  "waf": "XLabs Security WAF (XLabs)",
+  "kind": "header",
+  "key": "X-CDN",
+  "pattern": "XLabs Security"
+ },
+ {
+  "waf": "XLabs Security WAF (XLabs)",
+  "kind": "header",
+  "key": "Secured",
+  "pattern": "^By XLabs Security"
+ },
+ {
+  "waf": "XLabs Security WAF (XLabs)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "XLabs[-_]?.?WAF"
+ },
+ {
+  "waf": "Xuanwudun (Xuanwudun)",
+  "kind": "content",
+  "key": null,
+  "pattern": "admin\\.dbappwaf\\.cn/(index\\.php/Admin/ClientMisinform/)?"
+ },
+ {
+  "waf": "Xuanwudun (Xuanwudun)",
+  "kind": "content",
+  "key": null,
+  "pattern": "class=.(db[\\-_]?)?waf(.)?([\\-_]?row)?>"
+ },
+ {
+  "waf": "Yundun (Yundun)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "YUNDUN"
+ },
+ {
+  "waf": "Yundun (Yundun)",
+  "kind": "header",
+  "key": "X-Cache",
+  "pattern": "YUNDUN"
+ },
+ {
+  "waf": "Yundun (Yundun)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^yd_cookie="
+ },
+ {
+  "waf": "Yundun (Yundun)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Blocked by YUNDUN Cloud WAF"
+ },
+ {
+  "waf": "Yundun (Yundun)",
+  "kind": "content",
+  "key": null,
+  "pattern": "yundun\\.com/yd[-_]http[_-]error/"
+ },
+ {
+  "waf": "Yundun (Yundun)",
+  "kind": "content",
+  "key": null,
+  "pattern": "www\\.yundun\\.com/(static/js/fingerprint\\d{1}?\\.js)?"
+ },
+ {
+  "waf": "Yunsuo (Yunsuo)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^yunsuo_session="
+ },
+ {
+  "waf": "Yunsuo (Yunsuo)",
+  "kind": "content",
+  "key": null,
+  "pattern": "class=\\\"yunsuologo\\\""
+ },
+ {
+  "waf": "YXLink (YxLink Technologies)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "Yxlink([\\-_]?WAF)?"
+ },
+ {
+  "waf": "YXLink (YxLink Technologies)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^yx_ci_session="
+ },
+ {
+  "waf": "YXLink (YxLink Technologies)",
+  "kind": "cookie",
+  "key": null,
+  "pattern": "^yx_language="
+ },
+ {
+  "waf": "Zenedge (Zenedge)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "ZENEDGE"
+ },
+ {
+  "waf": "Zenedge (Zenedge)",
+  "kind": "header",
+  "key": "X-Zen-Fury",
+  "pattern": ".+?"
+ },
+ {
+  "waf": "Zenedge (Zenedge)",
+  "kind": "content",
+  "key": null,
+  "pattern": "/__zenedge/"
+ },
+ {
+  "waf": "ZScaler (Accenture)",
+  "kind": "header",
+  "key": "Server",
+  "pattern": "ZScaler"
+ },
+ {
+  "waf": "ZScaler (Accenture)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Access Denied.{0,10}?Accenture Policy"
+ },
+ {
+  "waf": "ZScaler (Accenture)",
+  "kind": "content",
+  "key": null,
+  "pattern": "policies\\.accenture\\.com"
+ },
+ {
+  "waf": "ZScaler (Accenture)",
+  "kind": "content",
+  "key": null,
+  "pattern": "login\\.zscloud\\.net/img_logo_new1\\.png"
+ },
+ {
+  "waf": "ZScaler (Accenture)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Zscaler to protect you from internet threats"
+ },
+ {
+  "waf": "ZScaler (Accenture)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Internet Security by ZScaler"
+ },
+ {
+  "waf": "ZScaler (Accenture)",
+  "kind": "content",
+  "key": null,
+  "pattern": "Accenture.{0,10}?webfilters indicate that the site likely contains"
+ }
+]

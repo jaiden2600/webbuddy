@@ -1,0 +1,762 @@
+{
+ "wp": {
+  "name": "WordPress",
+  "url": "https://wordpress.org"
+ },
+ "tilda": {
+  "name": "Tilda CMS",
+  "url": "https://tilda.cc/"
+ },
+ "mg": {
+  "name": "Magento",
+  "url": "https://magento.com"
+ },
+ "blg": {
+  "name": "Blogger By Google",
+  "url": "https://blogger.com"
+ },
+ "ghost": {
+  "name": "Ghost CMS",
+  "url": "https://ghost.org"
+ },
+ "lj": {
+  "name": "LiveJournal",
+  "url": "https://livejournal.com"
+ },
+ "tdc": {
+  "name": "3dCart",
+  "url": "https://3dcart.com"
+ },
+ "amcms": {
+  "name": "Ametys CMS",
+  "url": "https://ametys.org"
+ },
+ "apos": {
+  "name": "Apostrophe CMS",
+  "url": "https://apostrophecms.org"
+ },
+ "asciid": {
+  "name": "AsciiDoc",
+  "url": "https://methods.co.nz"
+ },
+ "dru": {
+  "name": "Drupal",
+  "url": "https://drupal.org"
+ },
+ "zyro": {
+  "name": "Zyro",
+  "url": "https://zyro.com/"
+ },
+ "bolt": {
+  "name": "Bolt",
+  "url": "https://bolt.com"
+ },
+ "brcms": {
+  "name": "BrowserCMS",
+  "url": "https://browsercms.com"
+ },
+ "bubble": {
+  "name": "Bubble",
+  "url": "https://bubble.is"
+ },
+ "abc": {
+  "name": "Adobe Business Catalyst",
+  "url": "https://businesscatalyst.com"
+ },
+ "ckan": {
+  "name": "CKAN",
+  "url": "https://ckan.org"
+ },
+ "cmds": {
+  "name": "CMS Made Simple",
+  "url": "https://cmsmadesimple.org"
+ },
+ "csim": {
+  "name": "CMSimple",
+  "url": "https://cmssimple.org"
+ },
+ "xe": {
+  "name": "XpressEngine",
+  "url": "https://xpressengine.com"
+ },
+ "tp3": {
+  "name": "TYPO3 CMS",
+  "url": "https://typo3.org"
+ },
+ "tpc": {
+  "name": "Textpattern CMS",
+  "url": "https://textpattern.com"
+ },
+ "joom": {
+  "name": "Joomla",
+  "url": "https://joomla.org"
+ },
+ "oc": {
+  "name": "OpenCart",
+  "url": "https://www.opencart.com"
+ },
+ "xoops": {
+  "name": "XOOPS",
+  "url": "http://xoops.org"
+ },
+ "ushahidi": {
+  "name": "Ushahidi",
+  "url": "http://www.ushahidi.com"
+ },
+ "umi": {
+  "name": "UMI.CMS",
+  "url": "https://www.umi-cms.ru"
+ },
+ "tiki": {
+  "name": "Tiki Wiki CMS Groupware",
+  "url": "http://tiki.org"
+ },
+ "wolf": {
+  "name": "Wolf CMS",
+  "url": "http://www.wolfcms.org"
+ },
+ "wix": {
+  "name": "WIX Website Builder",
+  "url": "http://wix.com"
+ },
+ "wb": {
+  "name": "WebsiteBaker CMS",
+  "url": "https://websitebaker.org/"
+ },
+ "wgui": {
+  "name": "WebGUI",
+  "url": "http://www.webgui.org"
+ },
+ "tidw": {
+  "name": "TiddlyWiki",
+  "url": "https://tiddlywiki.com/"
+ },
+ "sulu": {
+  "name": "SULU",
+  "url": "https://sulu.io/"
+ },
+ "subcms": {
+  "name": "Subrion CMS",
+  "url": "https://subrion.org/"
+ },
+ "sqm": {
+  "name": "Squiz Matrix",
+  "url": "https://www.squiz.net/technology/cms"
+ },
+ "spin": {
+  "name": "Spin CMS",
+  "url": "https://www.spin.cw/"
+ },
+ "sdev": {
+  "name": "solodev",
+  "url": "https://www.solodev.com/"
+ },
+ "snews": {
+  "name": "sNews",
+  "url": "https://snewscms.com/"
+ },
+ "score": {
+  "name": "Sitecore",
+  "url": "https://www.sitecore.com/"
+ },
+ "sim": {
+  "name": "SIMsite",
+  "url": "https://simgroep.nl/"
+ },
+ "spb": {
+  "name": "Simpl\u00e9bo",
+  "url": "https://www.simplebo.fr"
+ },
+ "sst": {
+  "name": "SilverStripe",
+  "url": "https://www.silverstripe.org/"
+ },
+ "silva": {
+  "name": "Silva CMS",
+  "url": "http://infrae.com/products/silva"
+ },
+ "dle": {
+  "name": "DataLife Engine",
+  "url": "https://dle-news.com"
+ },
+ "spity": {
+  "name": "Serendipity",
+  "url": "https://docs.s9y.org/"
+ },
+ "rcube": {
+  "name": "RoundCube Webmail",
+  "url": "https://roundcube.net/"
+ },
+ "slcms": {
+  "name": "SeamlessCMS",
+  "url": "https://www.seamlesscms.com/"
+ },
+ "rock": {
+  "name": "Rock RMS",
+  "url": "https://www.rockrms.com/"
+ },
+ "roadz": {
+  "name": "Roadiz CMS",
+  "url": "https://www.roadiz.io/"
+ },
+ "rite": {
+  "name": "RiteCMS",
+  "url": "http://ritecms.com/"
+ },
+ "rcms": {
+  "name": "RCMS",
+  "url": "https://www.reallycms.fi/"
+ },
+ "quick": {
+  "name": "Quick.Cms",
+  "url": "https://opensolution.org/cms-system-quick-cms.html"
+ },
+ "pcore": {
+  "name": "Pimcore",
+  "url": "https://pimcore.com/"
+ },
+ "pwind": {
+  "name": "phpWind",
+  "url": "https://www.phpwind.com/"
+ },
+ "phpc": {
+  "name": "phpCMS",
+  "url": "http://www.phpcms.cn/"
+ },
+ "percms": {
+  "name": "Percussion CMS",
+  "url": "https://www.percussion.com/"
+ },
+ "pblue": {
+  "name": "PencilBlue",
+  "url": "http://pencilblue.org"
+ },
+ "ophal": {
+  "name": "Ophal",
+  "url": "http://ophal.org"
+ },
+ "sfy": {
+  "name": "Sitefinity",
+  "url": "https://www.sitefinity.com/"
+ },
+ "otwsm": {
+  "name": "OpenText WSM",
+  "url": "http://www.opentext.com/"
+ },
+ "ocms": {
+  "name": "OpenCms",
+  "url": "http://www.opencms.org/"
+ },
+ "odoo": {
+  "name": "Odoo",
+  "url": "https://www.odoo.com/"
+ },
+ "share": {
+  "name": "Microsoft Sharepoint",
+  "url": "https://sharepoint.com"
+ },
+ "octcms": {
+  "name": "October CMS",
+  "url": "https://octobercms.com/"
+ },
+ "mura": {
+  "name": "Mura CMS",
+  "url": "http://www.getmura.com/"
+ },
+ "moto": {
+  "name": "Moto CMS",
+  "url": "https://www.motocms.com/"
+ },
+ "mnet": {
+  "name": "Mono.net",
+  "url": "https://mono.net"
+ },
+ "modx": {
+  "name": "MODX",
+  "url": "https://modx.com/"
+ },
+ "methd": {
+  "name": "Methode",
+  "url": "https://www.eidosmedia.com"
+ },
+ "mambo": {
+  "name": "Mambo",
+  "url": "http://mambo-foundation.org"
+ },
+ "lscms": {
+  "name": "LiveStreet CMS",
+  "url": "http://livestreetcms.com/"
+ },
+ "lepton": {
+  "name": "LEPTON CMS",
+  "url": "https://lepton-cms.org/"
+ },
+ "kbcms": {
+  "name": "Kooboo CMS",
+  "url": "https://www.kooboo.com/"
+ },
+ "koken": {
+  "name": "Koken",
+  "url": "http://koken.me"
+ },
+ "jimdo": {
+  "name": "Jimdo",
+  "url": "https://www.jimdo.com/"
+ },
+ "ibit": {
+  "name": "Indexhibit",
+  "url": "http://www.indexhibit.org/"
+ },
+ "wflow": {
+  "name": "Webflow CMS",
+  "url": "https://webflow.com/"
+ },
+ "jcms": {
+  "name": "Jalios JCMS",
+  "url": "http://www.jalios.com/"
+ },
+ "impage": {
+  "name": "ImpressPages CMS",
+  "url": "https://www.impresspages.org/"
+ },
+ "hotaru": {
+  "name": "Hotaru CMS",
+  "url": "http://hotarucms.org/"
+ },
+ "hippo": {
+  "name": "HIPPO CMS",
+  "url": "https://www.onehippo.org/"
+ },
+ "grav": {
+  "name": "GravCMS",
+  "url": "https://getgrav.org/"
+ },
+ "gsimp": {
+  "name": "GetSimple CMS",
+  "url": "http://get-simple.info/"
+ },
+ "fork": {
+  "name": "Fork CMS",
+  "url": "https://www.fork-cms.com/"
+ },
+ "phpn": {
+  "name": "PHP Nuke",
+  "url": "https://www.phpnuke.org/"
+ },
+ "flex": {
+  "name": "FlexCMP",
+  "url": "https://www.flexcmp.com"
+ },
+ "ezpu": {
+  "name": "eZ Publish",
+  "url": "https://ez.no/"
+ },
+ "exen": {
+  "name": "ExpressionEngine",
+  "url": "https://expressionengine.com/"
+ },
+ "epis": {
+  "name": "EPiServer",
+  "url": "https://www.episerver.com/"
+ },
+ "e107": {
+  "name": "e107",
+  "url": "https://e107.org/"
+ },
+ "dnn": {
+  "name": "DNN Platform",
+  "url": "http://www.dnnsoftware.com"
+ },
+ "phpbb": {
+  "name": "phpBB",
+  "url": "http://phpbb.com"
+ },
+ "dede": {
+  "name": "DEDE CMS",
+  "url": "http://dedecms.com/"
+ },
+ "dncms": {
+  "name": "Danneo CMS",
+  "url": "http://danneo.ru/"
+ },
+ "craft": {
+  "name": "Craft CMS",
+  "url": "https://craftcms.com/"
+ },
+ "dragon": {
+  "name": "CPG Dragonfly",
+  "url": "https://dragonflycms.org/"
+ },
+ "coton": {
+  "name": "Cotonti",
+  "url": "https://www.cotonti.com/"
+ },
+ "orchd": {
+  "name": "Orchard CMS",
+  "url": "https://orchardproject.net/"
+ },
+ "cbox": {
+  "name": "ContentBox",
+  "url": "https://www.contentboxcms.org/"
+ },
+ "conful": {
+  "name": "Contentful",
+  "url": "https://www.contentful.com/"
+ },
+ "cntsis": {
+  "name": "Contensis CMS",
+  "url": "https://zengenti.com/"
+ },
+ "cnido": {
+  "name": "CMS CONTENIDO",
+  "url": "https://www.contenido.org/"
+ },
+ "contao": {
+  "name": "Contao CMS",
+  "url": "https://contao.org/en/"
+ },
+ "con5": {
+  "name": "Concrete5 CMS",
+  "url": "https://www.concrete5.org/"
+ },
+ "arc": {
+  "name": "Arc Forum",
+  "url": "http://arclanguage.org/"
+ },
+ "bboard": {
+  "name": "Burning Board",
+  "url": "https://www.woltlab.com/"
+ },
+ "dscrs": {
+  "name": "Discourse",
+  "url": "https://www.discourse.org/"
+ },
+ "discuz": {
+  "name": "Discuz!",
+  "url": "http://www.discuz.net/"
+ },
+ "flarum": {
+  "name": "Flarum",
+  "url": "https://flarum.org/"
+ },
+ "fluxbb": {
+  "name": "FluxBB",
+  "url": "https://fluxbb.org/"
+ },
+ "ipb": {
+  "name": "IP.Board community forum",
+  "url": "https://www.invisioncommunity.com/"
+ },
+ "minibb": {
+  "name": "miniBB",
+  "url": "http://www.minibb.com/"
+ },
+ "mybb": {
+  "name": "MyBB",
+  "url": "https://mybb.com/"
+ },
+ "nodebb": {
+  "name": "NodeBB",
+  "url": "https://nodebb.org/"
+ },
+ "punbb": {
+  "name": "PunBB",
+  "url": "http://punbb.informer.com/"
+ },
+ "smf": {
+  "name": "Simple Machines Forum",
+  "url": "http://simplemachines.org/"
+ },
+ "vanilla": {
+  "name": "Vanilla Forums",
+  "url": "https://vanillaforums.com"
+ },
+ "uknva": {
+  "name": "uKnowva",
+  "url": "https://uknowva.com/"
+ },
+ "xf": {
+  "name": "XenForo",
+  "url": "https://xenforo.com/"
+ },
+ "xmb": {
+  "name": "XMB",
+  "url": "https://www.xmbforum.com/"
+ },
+ "yabb": {
+  "name": "YaBB (Yet another Bulletin Board)",
+  "url": "http://www.yabbforum.com/"
+ },
+ "aef": {
+  "name": "Advanced Electron Forum",
+  "url": "http://www.anelectron.com/"
+ },
+ "bhf": {
+  "name": "Beehive Forum",
+  "url": "https://www.beehiveforum.co.uk/"
+ },
+ "fudf": {
+  "name": "FUDforum",
+  "url": "http://fudforum.org/forum/"
+ },
+ "phorum": {
+  "name": "Phorum",
+  "url": "https://www.phorum.org/"
+ },
+ "yaf": {
+  "name": "Yet Another Forum (YAF)",
+  "url": "http://www.yetanotherforum.net"
+ },
+ "yazd": {
+  "name": "Yazd",
+  "url": "http://www.forumsoftware.ca/"
+ },
+ "ubbt": {
+  "name": "UBB.threads",
+  "url": "http://www.ubbcentral.com/"
+ },
+ "nnf": {
+  "name": "NoNonsense Forum",
+  "url": "http://camendesign.com/nononsense_forum"
+ },
+ "myupb": {
+  "name": "myUPB",
+  "url": "http://www.myupb.com"
+ },
+ "mvnf": {
+  "name": "mvnForum",
+  "url": "https://sourceforge.net/projects/mvnforum/"
+ },
+ "mwf": {
+  "name": "mwForum",
+  "url": "https://www.mwforum.org/"
+ },
+ "mcb": {
+  "name": "MercuryBoard",
+  "url": "http://www.mercuryboard.com/"
+ },
+ "aspf": {
+  "name": "AspNetForum",
+  "url": "https://www.jitbit.com/asp-net-forum/"
+ },
+ "jf": {
+  "name": "JForum",
+  "url": "http://www.jforum.net/"
+ },
+ "afsto": {
+  "name": "Afosto",
+  "url": "https://afosto.com/"
+ },
+ "abuy": {
+  "name": "Afterbuy",
+  "url": "https://www.afterbuy.de"
+ },
+ "arstta": {
+  "name": "Arastta",
+  "url": "https://arastta.org/"
+ },
+ "bigc": {
+  "name": "BigCommerce",
+  "url": "https://www.bigcommerce.com/"
+ },
+ "bigw": {
+  "name": "Bigware",
+  "url": "https://bigware.de"
+ },
+ "bizw": {
+  "name": "Bizweb",
+  "url": "https://www.sapo.vn"
+ },
+ "cexec": {
+  "name": "Clientexec",
+  "url": "https://www.clientexec.com/"
+ },
+ "cloudc": {
+  "name": "CloudCart",
+  "url": "https://cloudcart.com/"
+ },
+ "cmshop": {
+  "name": "ColorMeShop",
+  "url": "https://shop-pro.jp/"
+ },
+ "oracle_atg": {
+  "name": "Oracle ATG Web Commerce",
+  "url": "http://www.oracle.com/us/products/applications/atg/web-commerce/web-commerce-search-330138.html"
+ },
+ "mdle": {
+  "name": "Moodle",
+  "url": "https://moodle.com/"
+ },
+ "orkis": {
+  "name": "ORKIS Ajaris Websuite",
+  "url": "http://www.orkis.com/"
+ },
+ "cmdia": {
+  "name": "Comandia",
+  "url": "https://www.comandia.com/"
+ },
+ "coms": {
+  "name": "Commerce Server",
+  "url": "http://commerceserver.net"
+ },
+ "cosmos": {
+  "name": "Cosmoshop",
+  "url": "https://www.cosmoshop.de/"
+ },
+ "csc": {
+  "name": "CS Cart",
+  "url": "https://www.cs-cart.com/"
+ },
+ "cubec": {
+  "name": "CubeCart",
+  "url": "https://www.cubecart.com/"
+ },
+ "abda": {
+  "name": "Al Mubda",
+  "url": "http://www.almubda.net/"
+ },
+ "dweb": {
+  "name": "Dynamicweb",
+  "url": "https://www.dynamicweb.dk/"
+ },
+ "ecc": {
+  "name": "EC-CUBE",
+  "url": "https://www.ec-cube.net/"
+ },
+ "elcd": {
+  "name": "Elcodi",
+  "url": "http://elcodi.io/"
+ },
+ "epgs": {
+  "name": "ePages",
+  "url": "https://epages.com"
+ },
+ "ezpub": {
+  "name": "eZ Publish",
+  "url": "https://ez.no/"
+ },
+ "for3": {
+  "name": "Fortune3",
+  "url": "https://www.fortune3.com/"
+ },
+ "presta": {
+  "name": "PrestaShop",
+  "url": "https://www.prestashop.com/"
+ },
+ "btree": {
+  "name": "BigTree CMS",
+  "url": "https://www.bigtreecms.org/"
+ },
+ "pmoc": {
+  "name": "Proximis Omnichannel",
+  "url": "https://www.proximis.com"
+ },
+ "qcart": {
+  "name": "Quick.Cart",
+  "url": "https://opensolution.org/shopping-cart-quick-cart.html"
+ },
+ "rbsc": {
+  "name": "RBS Change",
+  "url": "https://www.rbschange.fr/"
+ },
+ "sfcc": {
+  "name": "Salesforce Commerce Cloud",
+  "url": "https://demandware.com/"
+ },
+ "sazito": {
+  "name": "Sazito",
+  "url": "https://sazito.com/"
+ },
+ "shopatron": {
+  "name": "Shopatron",
+  "url": "https://www.shopatron.com"
+ },
+ "umbraco": {
+  "name": "Umbraco",
+  "url": "https://umbraco.com"
+ },
+ "shoper": {
+  "name": "Shoper",
+  "url": "https://www.shoper.pl"
+ },
+ "shopery": {
+  "name": "Shopery",
+  "url": "https://shopery.com/"
+ },
+ "shopfa": {
+  "name": "ShopFA",
+  "url": "https://shopfa.com/"
+ },
+ "shopify": {
+  "name": "Shopify",
+  "url": "https://www.shopify.com/"
+ },
+ "shoptet": {
+  "name": "Shoptet",
+  "url": "https://www.shoptet.cz/"
+ },
+ "smartstore": {
+  "name": "Smartstore",
+  "url": "https://www.smartstore.com"
+ },
+ "solusquare": {
+  "name": "Solusquare Commerce Cloud",
+  "url": "https://www.solusquare.com/"
+ },
+ "spree": {
+  "name": "Spree",
+  "url": "https://spreecommerce.org/"
+ },
+ "bitrix": {
+  "name": "Bitrix",
+  "url": "https://www.1c-bitrix.ru"
+ },
+ "brightspot": {
+  "name": "Brightspot CMS",
+  "url": "https://www.brightspot.com/"
+ },
+ "amiro": {
+  "name": "Amiro.CMS",
+  "url": "https://www.amiro.ru"
+ },
+ "weebly": {
+  "name": "Weebly",
+  "url": "https://www.weebly.com/"
+ },
+ "ekmps": {
+  "name": "ekmPowershop",
+  "url": "https://www.ekm.com/"
+ },
+ "godaddywb": {
+  "name": "GoDaddy Website Builder",
+  "url": "https://godaddy.com/websites/website-builder"
+ },
+ "whmcs": {
+  "name": "WHMCS",
+  "url": "https://www.whmcs.com/"
+ },
+ "opennemas": {
+  "name": "OpenNemas CMS",
+  "url": "https://www.opennemas.com/"
+ },
+ "zencart": {
+  "name": "Zen Cart CMS",
+  "url": "https://www.zen-cart.com/"
+ },
+ "ipo": {
+  "name": "IPO CMS",
+  "url": "https://www.antee.cz/"
+ },
+ "hugo": {
+  "name": "Hugo",
+  "url": "https://gohugo.io/"
+ },
+ "squarespace": {
+  "name": "Squarespace",
+  "url": "https://www.squarespace.com/"
+ },
+ "notion": {
+  "name": "Notion",
+  "url": "https://notion.so"
+ }
+}

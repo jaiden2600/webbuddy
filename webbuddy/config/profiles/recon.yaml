@@ -1,0 +1,8 @@
+name: recon
+description: Core recon chain - subdomains, DNS resolution, HTTP probing, tech + TLS
+modules:
+  - subdomains-passive
+  - dns-resolve
+  - http-probe
+  - technology-detect
+  - tls-check

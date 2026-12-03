@@ -1,0 +1,143 @@
+# Fuzzing context keyword config - edit ~/.webbuddy/fuzzing_keywords.txt to customise.
+# This file is copied to ~/.webbuddy/fuzzing_keywords.txt on first use and is not
+# read again after that. All changes should be made to the copy in ~/.webbuddy/.
+#
+# ── Wordlist mapping ─────────────────────────────────────────────────────────
+# [wordlists] maps each wordlist file to the context keywords that should use it.
+# Format:  wordlist.txt = keyword1, keyword2, keyword3, ...
+# Files live in ~/.webbuddy/wordlists/.
+#
+# Add as many keywords as you like on the right-hand side - they all funnel
+# into the same wordlist. "default" is a reserved keyword used when fuzz_all
+# is enabled and no other context matches.
+#
+# ── Context detection ─────────────────────────────────────────────────────────
+# Sections use [tier.context] headers. Tier options:
+#   host_prefixes   - subdomain starts with one of the listed strings
+#   path_substrings - a known URL path contains the listed substring (case-insensitive)
+#   tech_keywords   - httpx fingerprinted tech contains the listed keyword (case-insensitive)
+#
+# Detection priority: host_prefixes → path_substrings → tech_keywords
+# Within each tier entries are checked top-to-bottom; first match wins.
+# Hosts that match nothing are skipped unless fuzz_all: true is set.
+
+[wordlists]
+api.txt       = api, graphql, rest, gateway
+admin.txt     = admin, portal, panel, console
+dev.txt       = dev, staging, beta
+wordpress.txt = wordpress
+java.txt      = java, spring, tomcat
+php.txt       = php, laravel
+dotnet.txt    = dotnet
+quickhits.txt    = default
+
+[host_prefixes.api]
+api.
+api-
+graphql.
+rest.
+gateway.
+service.
+services.
+backend.
+microservice.
+swagger.
+
+[host_prefixes.admin]
+admin.
+portal.
+console.
+dashboard.
+manage.
+manager.
+management.
+cpanel.
+control.
+panel.
+helpdesk.
+staff.
+internal.
+backoffice.
+back-office.
+ops.
+
+[host_prefixes.dev]
+dev.
+dev-
+staging.
+stage.
+test.
+testing.
+uat.
+qa.
+sandbox.
+preprod.
+pre-prod.
+beta.
+demo.
+preview.
+canary.
+nightly.
+experimental.
+
+[path_substrings.wordpress]
+/wp-json/
+/wp-admin/
+/wp-content/
+/wp-includes/
+/xmlrpc.php
+
+[path_substrings.api]
+/api/
+/graphql
+/v1/
+/v2/
+/v3/
+/v4/
+/v5/
+/rest/
+/openapi
+/swagger
+
+[path_substrings.admin]
+/admin/
+/manage/
+/console/
+/dashboard/
+/backoffice/
+/staff/
+/internal/
+
+[tech_keywords.wordpress]
+wordpress
+wp-rocket
+woocommerce
+elementor
+yoast
+
+[tech_keywords.java]
+tomcat
+spring
+jboss
+wildfly
+struts
+jetty
+grails
+glassfish
+
+[tech_keywords.php]
+php
+laravel
+symfony
+codeigniter
+cakephp
+zend
+drupal
+joomla
+
+[tech_keywords.dotnet]
+asp.net
+iis
+.net
+blazor
+razor
